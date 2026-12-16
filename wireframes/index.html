@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wireframes — Zopping Sales</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%234f46e5'/%3E%3Cpath d='M5 8h14M8 12h8M10.5 16h3' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f3f5fb;color:#0f172a;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{background:#fff;border-bottom:1px solid #e6e9f2;position:sticky;top:0;z-index:5}
+.top .in{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:8px;background:#4f46e5;display:grid;place-items:center}
+.sep{width:1px;height:22px;background:#e2e6ef}
+.top .name{color:#64748b;font-weight:600}
+.top .gh{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;text-decoration:none;background:#eef0ff;color:#3730a3;padding:8px 14px;border-radius:10px}
+main{max-width:1200px;margin:0 auto;padding:44px 24px 64px}
+h1{font-size:36px;margin:0;letter-spacing:-.02em}
+h1 span{color:#4f46e5}
+.lead{color:#64748b;font-size:16px;margin:10px 0 22px;max-width:620px;line-height:1.55}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.stat{background:#fff;border:1px solid #e6e9f2;border-radius:999px;padding:8px 14px;font-size:14px;color:#475569}
+.stat b{color:#0f172a}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.bar input{flex:1;min-width:240px;height:44px;border:1px solid #dfe3ec;border-radius:12px;padding:0 16px;font:inherit;background:#fff}
+.bar input:focus,.chip:focus-visible,.card:focus-visible{outline:2px solid #4f46e5;outline-offset:2px}
+.chip{height:44px;padding:0 18px;border-radius:12px;border:1px solid #dfe3ec;background:#fff;font:inherit;font-weight:600;font-size:14px;color:#475569;cursor:pointer}
+.chip[aria-pressed=true]{background:#eef0ff;border-color:#c7cbff;color:#3730a3}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid #e6e9f2;border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(30,41,99,.1)}
+.hero{height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background-image:radial-gradient(rgba(15,23,42,.07) 1px,transparent 1px);background-size:14px 14px}
+.hero .ic{font-size:42px;line-height:1}
+.kind{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:#fff;border:1px solid currentColor}
+.c-indigo{background-color:#eef0ff;color:#4338ca}.c-green{background-color:#e9f9ef;color:#15803d}.c-orange{background-color:#fff1e8;color:#c2410c}
+.c-pink{background-color:#fdeef5;color:#be185d}.c-blue{background-color:#e8f2ff;color:#1d4ed8}.c-teal{background-color:#e6f7f6;color:#0f766e}
+.body{padding:20px 22px;flex:1}
+.body h2{font-size:18px;margin:0 0 8px}
+.body p{margin:0;color:#64748b;font-size:14px;line-height:1.55}
+.foot{border-top:1px solid #eef0f5;padding:14px 22px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:4px 9px;border-radius:999px;background:#f1f5f9;color:#475569}
+.lock{background:#fff7e6;color:#a16207}
+.date{margin-left:auto;font-size:13px;color:#94a3b8}
+.go{width:32px;height:32px;border-radius:9px;background:#f1f5f9;display:grid;place-items:center;color:#475569}
+.add{border:2px dashed #cdd3e0;background:transparent;align-items:center;justify-content:center;text-align:center;padding:30px;color:#64748b;min-height:300px}
+.add b{display:block;font-size:40px;color:#94a3b8;font-weight:400}
+.add h2{font-size:17px;color:#334155;margin:6px 0}
+.add code{background:#eef0f5;padding:2px 6px;border-radius:6px;font-size:13px}
+.empty{grid-column:1/-1;text-align:center;color:#64748b;padding:40px}
+footer{text-align:center;color:#94a3b8;font-size:13px;padding:0 24px 40px}
+@media (max-width:600px){h1{font-size:28px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="logo" href="index.html"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M4 7h16M7 12h10M10 17h4"/></svg></i>Zopping Sales</a>
+  <span class="sep"></span><span class="name">Wireframes</span>
+  <a class="gh" href="https://github.com/sunilkumar-zoping/Zopping-Sales/tree/main/wireframes"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg>Zopping-Sales</a>
+</div></header>
+<main>
+  <h1>Product <span>Wireframes</span></h1>
+  <p class="lead">Screens, flows and clickable prototypes for the Zopping sales CRM and related work. Click any card to open it.</p>
+  <div class="stats">
+    <span class="stat">📁 Total: <b id="total">–</b></span>
+    <span class="stat">🕐 Last updated: <b id="updated">–</b></span>
+    <span class="stat">🔗 <b>sunilkumar-zoping.github.io/Zopping-Sales/wireframes</b></span>
+  </div>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search wireframes…" aria-label="Search wireframes">
+    <div id="chips" style="display:flex;flex-wrap:wrap;gap:10px"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer>Zopping Sales · product team</footer>
+<script>
+(async function(){
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  let items=[];
+  try{ items=await (await fetch('projects.json',{cache:'no-store'})).json(); }catch(e){ items=[]; }
+  document.getElementById('total').textContent=items.length;
+  document.getElementById('updated').textContent=items.length?items[0].date:'–';
+  const tags=['All',...new Set(items.flatMap(i=>i.tags||[]))];
+  let tag='All';
+  const chips=document.getElementById('chips');
+  chips.innerHTML=tags.map(t=>`<button class="chip" type="button" aria-pressed="${t==='All'}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+  chips.onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;tag=b.dataset.t;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));draw();};
+  const q=document.getElementById('q'); q.oninput=draw;
+  function draw(){
+    const s=q.value.trim().toLowerCase();
+    const list=items.filter(i=>(tag==='All'||(i.tags||[]).includes(tag))&&(!s||(i.title+' '+i.summary+' '+(i.tags||[]).join(' ')).toLowerCase().includes(s)));
+    document.getElementById('grid').innerHTML=(list.length?list.map(i=>`
+      <a class="card" href="${esc(i.url)}">
+        <div class="hero c-${esc(i.color||'indigo')}"><span class="ic" aria-hidden="true">${esc(i.icon||'📄')}</span><span class="kind">${esc(i.kind||'')}</span></div>
+        <div class="body"><h2>${esc(i.title)}</h2><p>${esc(i.summary||'')}</p></div>
+        <div class="foot">${(i.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}${i.locked?'<span class="tag lock">🔒 Locked</span>':''}<span class="date">${esc(i.date||'')}</span><span class="go" aria-hidden="true">→</span></div>
+      </a>`).join(''):'<p class="empty">Nothing matches that search.</p>')+`
+      <div class="card add"><div><b>+</b><h2>Add a wireframe</h2><p>Upload an <code>.html</code> file to the <code>wireframes</code> folder on GitHub and add a line for it in <code>projects.json</code>.</p></div></div>`;
+  }
+  draw();
+})();
+</script>
+</body>
+</html>

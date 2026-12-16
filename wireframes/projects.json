@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Pipeline CRM — Sales team UI",
+    "kind": "App · 27 Screens",
+    "icon": "🖥️",
+    "color": "indigo",
+    "url": "pipeline-crm-ui.html",
+    "summary": "Every screen of the CRM for Inside Sales, Sales and Admin: My day, lead and call screen, SQL inbox, account, deal, quote builder, forecast, reports, dispositions, routing, settings, report builder and two mobile screens for field sales.",
+    "tags": ["App", "Sales", "Admin"],
+    "date": "Dec 2026"
+  },
+  {
+    "title": "Pipeline CRM — Live app",
+    "kind": "App · Clickable",
+    "icon": "▶️",
+    "color": "green",
+    "url": "../app/",
+    "summary": "The real app running in your browser with sample data. Sign in as Riya (Inside Sales), Karan (Sales), Divya, Sneha, Neeraj or Admin and work a lead from first call to a won deal.",
+    "tags": ["App", "Sales", "Admin"],
+    "date": "Dec 2026"
+  },
+  {
+    "title": "Sales flow — Inside Sales to Sales",
+    "kind": "Process · 9 Steps",
+    "icon": "🔀",
+    "color": "orange",
+    "url": "sales-flow.html",
+    "summary": "The end-to-end process: lead sourcing, hunting, entering in the tool, calling, handoff, discovery, proposal, negotiation and close, with send-back reasons, dispositions, linking rules and who sees what.",
+    "tags": ["Process", "Sales"],
+    "date": "Dec 2026"
+  },
+  {
+    "title": "Guided tour — try the full process",
+    "kind": "Tour · 10 Tasks",
+    "icon": "🧭",
+    "color": "pink",
+    "url": "../try.html",
+    "summary": "A step-by-step practice run for the team: switch between people, complete each task and see the lead move from Inside Sales to Sales.",
+    "tags": ["Training", "Sales"],
+    "date": "Dec 2026"
+  },
+  {
+    "title": "Pipeline API reference",
+    "kind": "Developers · API",
+    "icon": "🔌",
+    "color": "blue",
+    "url": "../api.html",
+    "summary": "Every API endpoint for leads, accounts, deals, quotes, files, imports, sequences and webhooks, with examples to connect website forms and other tools.",
+    "tags": ["Developers"],
+    "date": "Dec 2026"
+  },
+  {
+    "title": "Pipeline website",
+    "kind": "Marketing · 4 Pages",
+    "icon": "🌐",
+    "color": "teal",
+    "url": "../index.html",
+    "summary": "The public product website: home with product tour and pricing, about, developers and book-a-demo pages.",
+    "tags": ["Marketing"],
+    "date": "Dec 2026"
+  }
+]
