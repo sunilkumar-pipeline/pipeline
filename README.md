@@ -22,7 +22,7 @@ The real backend (identity, leads, crm and the gateway, written in Go) is compil
 to WebAssembly (`pipeline.wasm`) and runs inside the visitor's browser with sample
 data, so nothing is sent to a server and reloading the page starts over.
 
-Open https://sunilkumar-zoping.github.io/Zopping-Sales/app/ and pick a person on
+Open https://sunilkumar-pipeline.github.io/pipeline/app/ and pick a person on
 the sign-in page (password `demo-password-123`).
 
 It is built from the application code with `deploy/demo/build.sh out/app`.
