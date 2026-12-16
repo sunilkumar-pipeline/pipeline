@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline CRM – sales CRM for Inside Sales and Sales teams in India</title>
+<meta name="description" content="Pipeline is a sales CRM built for Indian B2B teams: Inside Sales and Sales working one flow from lead to closed deal, with GST quotes, ₹ lakh/crore and DPDP-ready data rules.">
+<meta property="og:title" content="Pipeline CRM – sales CRM for Inside Sales and Sales teams in India">
+<meta property="og:description" content="Pipeline is a sales CRM built for Indian B2B teams: Inside Sales and Sales working one flow from lead to closed deal, with GST quotes, ₹ lakh/crore and DPDP-ready data rules.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%234f46e5'/%3E%3Cpath d='M5 8h14M8 12h8M10.5 16h3' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+.pg{width:100%;font-family:Inter,system-ui,sans-serif;color:#1d2433;background:#fff;-webkit-font-smoothing:antialiased}
+.pg a{color:#0b5cff}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.sec{padding:96px 0}
+.sky{background:#eef6ff}
+.soft{background:#f6f8fb}
+.navy{background:#032d60;color:#fff}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0b5cff;margin-bottom:14px}
+.h1{font-size:60px;line-height:1.04;font-weight:800;letter-spacing:-.03em;color:#032d60;margin:0}
+.h2{font-size:42px;line-height:1.1;font-weight:800;letter-spacing:-.025em;color:#032d60;margin:0}
+.h3{font-size:20px;line-height:1.3;font-weight:700;color:#032d60;margin:0}
+.navy .h2,.navy .h3,.navy .h1{color:#fff}
+.lead{font-size:19px;line-height:1.6;color:#444e63;margin:18px 0 0}
+.navy .lead{color:#c9d6ea}
+.p{font-size:15.5px;line-height:1.6;color:#444e63;margin:8px 0 0}
+.center{text-align:center}
+.center .lead{max-width:720px;margin-left:auto;margin-right:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.pg a.btn-o,.btn-o{background:#ff5c35;color:#fff}
+.pg a.btn-o:hover,.btn-o:hover{background:#e04a24;color:#fff}
+.pg a.btn-g,.btn-g{background:#fff;color:#032d60;border-color:#032d60}
+.pg a.btn-g:hover{background:#032d60;color:#fff}
+.pg a.btn-w{background:#fff;color:#032d60}
+.pg a.btn-wl{background:transparent;color:#fff;border-color:#fff}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px}
+.c-is{background:#e3edff;color:#0847c7}
+.c-s{background:#ffe9e2;color:#b83a17}
+.c-h{background:#efe8fd;color:#5b34b8}
+.c-a{background:#e3f6ec;color:#0c6b3c}
+.c-soon{background:#fff4d6;color:#8a5a00}
+.card{background:#fff;border:1px solid #e3e8f0;border-radius:18px;padding:28px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.split>*{flex:1 1 440px;min-width:0}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}
+.ico svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ul{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-direction:column;gap:12px}
+.ul li{display:flex;gap:10px;font-size:15.5px;line-height:1.5;color:#2d3648}
+.ul li:before{content:"";flex:none;width:20px;height:20px;margin-top:1px;border-radius:10px;background:#e3f6ec url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.6 2.5L14 7.5' fill='none' stroke='%230c6b3c' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.navy .ul li{color:#e6edf8}
+.ul li.soon:before{display:none}
+.win{background:#fff;border-radius:16px;box-shadow:0 30px 80px rgba(3,45,96,.18),0 2px 6px rgba(3,45,96,.08);overflow:hidden;border:1px solid #dfe6f0}
+.winbar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#f3f6fa;border-bottom:1px solid #e3e8f0}
+.winbar i{width:10px;height:10px;border-radius:5px;background:#d5dbe5;display:block}
+.float{position:absolute;background:#fff;border-radius:14px;box-shadow:0 16px 40px rgba(3,45,96,.18);padding:14px 16px;border:1px solid #e3e8f0}
+.mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.code{background:#0b1730;color:#d7e3ff;border-radius:14px;padding:20px 22px;font-size:13.5px;line-height:1.65;overflow:auto;margin:0;white-space:pre}
+.code .k{color:#ff9f80}.code .s{color:#9be3b8}.code .c{color:#7d8db0}
+.m{display:inline-block;min-width:58px;text-align:center;font-size:11.5px;font-weight:800;padding:3px 0;border-radius:6px}
+.m-GET{background:#e3f6ec;color:#0c6b3c}.m-POST{background:#e3edff;color:#0847c7}.m-PATCH{background:#fff4d6;color:#8a5a00}.m-PUT{background:#efe8fd;color:#5b34b8}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{padding:14px 16px;text-align:left;border-bottom:1px solid #e3e8f0;vertical-align:top}
+.tbl th{font-size:13px;color:#5b6577;font-weight:700}
+details.faq{border-bottom:1px solid #e3e8f0;padding:20px 0}
+details.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:17px;color:#032d60;display:flex;justify-content:space-between;gap:16px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary:after{content:"+";font-size:24px;line-height:1;color:#0b5cff}
+details.faq[open] summary:after{content:"–"}
+.pg a:focus-visible,.pg button:focus-visible,.pg summary:focus-visible,.pg input:focus-visible,.pg select:focus-visible,.pg textarea:focus-visible{outline:3px solid #ff5c35;outline-offset:2px}
+.navlink{color:#1d2433!important;text-decoration:none;font-weight:600;font-size:15px;padding:12px 4px}
+.navlink:hover{color:#0b5cff!important}
+.navlink.on{color:#0b5cff!important;box-shadow:inset 0 -3px 0 #0b5cff}
+.foot a{color:#c9d6ea;text-decoration:none;font-size:14.5px}
+.foot a:hover{color:#fff;text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="pg">
+<div style="background:#032d60;color:#fff;font-size:14px;text-align:center;padding:10px 24px"><b>New:</b> an open API for your website forms and tools. <a href="developers.html" style="color:#9cc3ff;font-weight:700">See the developer docs ›</a></div><header style="background:#fff;border-bottom:1px solid #e3e8f0;position:relative;z-index:2"><nav aria-label="Main" class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 32px;min-height:72px"><a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:23px;color:#032d60;letter-spacing:-.02em"><span aria-hidden="true" style="display:inline-flex;gap:3px;align-items:flex-end"><span style="width:9px;height:18px;background:#0b5cff;border-radius:3px"></span><span style="width:9px;height:24px;background:#7a4fe0;border-radius:3px"></span><span style="width:9px;height:14px;background:#ff5c35;border-radius:3px"></span></span>Pipeline</a><div style="display:flex;flex-wrap:wrap;gap:4px 22px;flex:1"><a class="navlink" href="index.html#tour">Product tour</a><a class="navlink" href="index.html#features">Features</a><a class="navlink" href="index.html#pricing">Pricing</a><a class="navlink" href="developers.html">Developers</a><a class="navlink" href="about.html">About</a></div><div style="display:flex;gap:12px;align-items:center"><a class="navlink" href="try.html">Try it</a><a class="btn btn-o" href="demo.html" style="min-height:44px;padding:0 20px;font-size:15px">Book a demo</a></div></nav></header>
+
+<section style="background:linear-gradient(180deg,#e6f2ff 0%,#f4f9ff 70%,#fff 100%);position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#cfe4ff 0%,rgba(207,228,255,0) 70%);right:-120px;top:-160px"></div>
+<div aria-hidden="true" style="position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#ffe1d6 0%,rgba(255,225,214,0) 70%);left:-160px;bottom:-140px"></div>
+<div class="wrap split" style="padding-top:72px;padding-bottom:88px;position:relative;gap:64px">
+<div style="flex:1 1 460px">
+<span class="chip c-is" style="font-size:13px">The CRM for Inside Sales + Sales teams</span>
+<h1 class="h1" style="margin-top:20px">Two sales teams.<br>One pipeline.<br><span style="color:#0b5cff">Zero lost leads.</span></h1>
+<p class="lead">Pipeline is a sales CRM. Inside Sales finds and qualifies leads, hands the good ones to Sales, and Sales closes them, with every call, handoff and deal in one place.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px"><a class="btn btn-o" href="demo.html">Book a free demo</a><a class="btn btn-g" href="#tour">Take the product tour</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;font-size:14px;color:#444e63;font-weight:600"><span>✓ Built for Indian B2B teams</span><span>✓ Data stored in India</span><span>✓ Open API</span></div>
+</div>
+<div style="flex:1 1 560px">
+<div style="position:relative;padding:10px 0 30px">
+ <div class="win" role="img" aria-label="Pipeline app showing the sales pipeline board with leads moving from Inside Sales to Sales">
+  <div class="winbar"><i></i><i></i><i></i><span style="margin-left:12px;font-size:12px;color:#7b8699;background:#fff;border:1px solid #e3e8f0;border-radius:6px;padding:3px 10px">app.pipeline.in / pipeline</span></div>
+  <div style="display:flex;min-height:380px">
+   <div style="width:150px;background:#032d60;color:#c9d6ea;padding:16px 12px;font-size:12.5px;display:flex;flex-direction:column;gap:4px;flex:none">
+    <b style="color:#fff;font-size:13px;margin-bottom:8px">Riya · Inside Sales</b>
+    <span style="padding:7px 9px;border-radius:7px">My day</span>
+    <span style="padding:7px 9px;border-radius:7px">Leads</span>
+    <span style="padding:7px 9px;border-radius:7px;background:#1e4a85;color:#fff">Pipeline</span>
+    <span style="padding:7px 9px;border-radius:7px">Accounts</span>
+    <span style="padding:7px 9px;border-radius:7px">Reports</span>
+   </div>
+   <div style="flex:1;padding:16px;background:#f6f8fb;min-width:0">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px"><b style="font-size:15px;color:#032d60">Pipeline · this month</b><span class="chip c-a">₹1.84 Cr open</span></div>
+    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;font-size:11.5px">
+     <div><div style="font-weight:700;color:#0847c7;margin-bottom:6px">Qualifying · 42</div>
+      <div style="background:#fff;border-radius:8px;padding:9px;border-left:3px solid #0b5cff;margin-bottom:7px"><b>Delta Motors</b><br><span style="color:#6b7588">Call 2 of 8</span></div>
+      <div style="background:#fff;border-radius:8px;padding:9px;border-left:3px solid #0b5cff"><b>Zenith Pharma</b><br><span style="color:#6b7588">BANT 3/4</span></div></div>
+     <div><div style="font-weight:700;color:#5b34b8;margin-bottom:6px">Handed off · 6</div>
+      <div style="background:#fff;border-radius:8px;padding:9px;border-left:3px solid #7a4fe0;margin-bottom:7px"><b>Northwind Logistics</b><br><span style="color:#b83a17;font-weight:700">19 h left</span></div>
+      <div style="background:#fff;border-radius:8px;padding:9px;border-left:3px solid #7a4fe0"><b>Metro Builders</b><br><span style="color:#6b7588">Meeting Mon</span></div></div>
+     <div><div style="font-weight:700;color:#b83a17;margin-bottom:6px">Proposal · 9</div>
+      <div style="background:#fff;border-radius:8px;padding:9px;border-left:3px solid #ff5c35;margin-bottom:7px"><b>Sunrise Hospitals</b><br><span style="color:#6b7588">₹42 L</span></div>
+      <div style="background:#fff;border-radius:8px;padding:9px;border-left:3px solid #ff5c35"><b>Orbit Retail</b><br><span style="color:#6b7588">₹18 L</span></div></div>
+     <div><div style="font-weight:700;color:#0c6b3c;margin-bottom:6px">Won · 5</div>
+      <div style="background:#fff;border-radius:8px;padding:9px;border-left:3px solid #089949"><b>Kaveri Foods</b><br><span style="color:#6b7588">₹26 L</span></div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="float" style="left:-34px;bottom:-4px;width:250px">
+  <div style="font-size:11px;font-weight:800;color:#5b34b8;letter-spacing:.05em">HANDOFF</div>
+  <div style="font-size:14px;font-weight:700;color:#032d60;margin-top:4px">Riya → Karan</div>
+  <div style="font-size:12.5px;color:#6b7588;margin-top:2px">Northwind · meeting Mon 15:00</div>
+  <div style="height:6px;background:#efe8fd;border-radius:3px;margin-top:10px"><div style="width:22%;height:6px;background:#7a4fe0;border-radius:3px"></div></div>
+ </div>
+ <div class="float" style="right:-22px;bottom:-4px;width:240px">
+  <div style="display:flex;gap:8px;align-items:center"><span style="width:26px;height:26px;border-radius:13px;background:#fde4e4;color:#c22;display:grid;place-items:center;font-weight:800;font-size:14px">!</span><b style="font-size:13.5px;color:#032d60">Duplicate found</b></div>
+  <div style="font-size:12.5px;color:#6b7588;margin-top:6px">Northwind Logistics already belongs to Aman.</div>
+ </div>
+</div></div>
+</div></section>
+
+<section class="sec" aria-labelledby="what"><div class="wrap">
+<div class="center"><span class="eyebrow">What Pipeline does</span><h2 class="h2" id="what">How it works, in 3 steps</h2>
+<p class="lead">Most CRMs are built for one team. Pipeline is built for the moment a lead moves from one team to the other, because that’s where deals get lost.</p></div>
+<div class="grid3" style="margin-top:48px"><div class="card" style="position:relative;padding:32px">
+<div style="width:44px;height:44px;border-radius:22px;background:#0b5cff;color:#fff;display:grid;place-items:center;font-weight:800;font-size:19px">1</div>
+<h3 class="h3" style="margin-top:18px">Inside Sales finds and qualifies</h3><p class="p">Reps call new leads, log every call and check budget, authority, need and timing.</p><span class="chip c-is" style="margin-top:16px">Inside Sales</span></div><div class="card" style="position:relative;padding:32px">
+<div style="width:44px;height:44px;border-radius:22px;background:#7a4fe0;color:#fff;display:grid;place-items:center;font-weight:800;font-size:19px">2</div>
+<h3 class="h3" style="margin-top:18px">Pipeline hands off</h3><p class="p">The qualified lead goes to a Sales rep with a meeting and a note. Sales has 24 hours to accept or send it back.</p><span class="chip c-h" style="margin-top:16px">Automatic</span></div><div class="card" style="position:relative;padding:32px">
+<div style="width:44px;height:44px;border-radius:22px;background:#ff5c35;color:#fff;display:grid;place-items:center;font-weight:800;font-size:19px">3</div>
+<h3 class="h3" style="margin-top:18px">Sales closes and renews</h3><p class="p">The lead becomes an account, contacts and a deal. Sales moves it to won, and renewal reminders follow.</p><span class="chip c-s" style="margin-top:16px">Sales</span></div></div>
+</div></section>
+
+<section class="sec sky" id="tour" aria-labelledby="tourh"><div class="wrap">
+<div class="center"><span class="eyebrow">Product tour</span><h2 class="h2" id="tourh">Follow a lead from first call to closed deal</h2>
+<p class="lead">Pick a step to see the screen each team uses.</p></div>
+<div role="tablist" data-tabs="t" aria-label="Product tour steps" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:40px 0 48px"><button type="button" role="tab" data-tab-group="t" data-tab="0" aria-selected="true" data-on="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid #0b5cff;background:#fff;color:#032d60;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px rgba(11,92,255,.16)" data-off="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit" style="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid #0b5cff;background:#fff;color:#032d60;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px rgba(11,92,255,.16)"><span style="display:block;font-size:16px">Capture leads</span><span style="display:block;font-size:12.5px;font-weight:600;opacity:.75;margin-top:2px">Inside Sales</span></button><button type="button" role="tab" data-tab-group="t" data-tab="1" aria-selected="false" data-on="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid #0b5cff;background:#fff;color:#032d60;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px rgba(11,92,255,.16)" data-off="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit" style="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit"><span style="display:block;font-size:16px">Call and qualify</span><span style="display:block;font-size:12.5px;font-weight:600;opacity:.75;margin-top:2px">Inside Sales</span></button><button type="button" role="tab" data-tab-group="t" data-tab="2" aria-selected="false" data-on="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid #0b5cff;background:#fff;color:#032d60;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px rgba(11,92,255,.16)" data-off="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit" style="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit"><span style="display:block;font-size:16px">Hand off</span><span style="display:block;font-size:12.5px;font-weight:600;opacity:.75;margin-top:2px">Both teams</span></button><button type="button" role="tab" data-tab-group="t" data-tab="3" aria-selected="false" data-on="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid #0b5cff;background:#fff;color:#032d60;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px rgba(11,92,255,.16)" data-off="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit" style="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit"><span style="display:block;font-size:16px">Close deals</span><span style="display:block;font-size:12.5px;font-weight:600;opacity:.75;margin-top:2px">Sales</span></button><button type="button" role="tab" data-tab-group="t" data-tab="4" aria-selected="false" data-on="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid #0b5cff;background:#fff;color:#032d60;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px rgba(11,92,255,.16)" data-off="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit" style="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit"><span style="display:block;font-size:16px">See reports</span><span style="display:block;font-size:12.5px;font-weight:600;opacity:.75;margin-top:2px">Managers</span></button><button type="button" role="tab" data-tab-group="t" data-tab="5" aria-selected="false" data-on="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid #0b5cff;background:#fff;color:#032d60;font-weight:800;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px rgba(11,92,255,.16)" data-off="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit" style="text-align:left;padding:16px 18px;border-radius:14px;border:2px solid transparent;background:rgba(255,255,255,.6);color:#032d60;font-weight:800;cursor:pointer;font-family:inherit"><span style="display:block;font-size:16px">Control access</span><span style="display:block;font-size:12.5px;font-weight:600;opacity:.75;margin-top:2px">Admins</span></button></div>
+<div data-panel-group="t" data-panel="0"><div role="tabpanel" class="split" style="align-items:center">
+<div><h3 class="h2" style="font-size:34px">Every lead enters once, and duplicates are caught.</h3><p class="lead">Leads come from your forms, events, referrals and lists. Pipeline checks the company and email as you type and flags any match in red.</p><ul class="ul"><li>Tag every lead with its source and campaign</li><li>Score and tier leads to decide who calls first</li><li>Duplicates stop before they are saved</li></ul></div><div><div class="win"><div class="winbar"><i></i><i></i><i></i></div><div style="padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px">
+ <b style="grid-column:1/-1;font-size:16px;color:#032d60">New lead</b><div style="display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#5b6577">Name<div style="height:38px;border:1px solid #d5dbe5;border-radius:8px;padding:0 11px;display:flex;align-items:center;font-size:13.5px;font-weight:500;color:#1d2433;background:#fff;">Arjun Kapoor</div></div><div style="display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#5b6577">Company<div style="height:38px;border:1px solid #d5dbe5;border-radius:8px;padding:0 11px;display:flex;align-items:center;font-size:13.5px;font-weight:500;color:#1d2433;background:#fff;">Northwind Logistics</div></div><div style="display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#5b6577">Source<div style="height:38px;border:1px solid #d5dbe5;border-radius:8px;padding:0 11px;display:flex;align-items:center;font-size:13.5px;font-weight:500;color:#1d2433;background:#fff;">Website form ▾</div></div><div style="display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#5b6577">Campaign<div style="height:38px;border:1px solid #d5dbe5;border-radius:8px;padding:0 11px;display:flex;align-items:center;font-size:13.5px;font-weight:500;color:#1d2433;background:#fff;">Diwali webinar</div></div><div style="grid-column:1/-1;background:#fdecec;border:1px solid #f3b9b9;border-radius:10px;padding:12px 14px;font-size:13.5px;color:#8a1c1c"><b>Possible duplicate.</b> Northwind Logistics is already owned by Aman (Inside Sales). Ask your manager to transfer it.</div>
+ <div style="grid-column:1/-1;display:flex;gap:8px"><span class="chip c-a">Tier A</span><span class="chip c-s">Hot</span><span class="chip c-is">Score 82</span></div></div></div></div></div></div><div data-panel-group="t" data-panel="1" hidden><div role="tabpanel" class="split" style="align-items:center">
+<div><h3 class="h2" style="font-size:34px">Log a call in two clicks, and the follow-up sets itself.</h3><p class="lead">Pick a disposition and sub-reason from the dropdown. Pipeline moves the lead and schedules the next touch.</p><ul class="ul"><li>Call queue sorted by score and due follow-ups</li><li>Budget, authority, need and timing on one card</li><li>Consent for calls, email and WhatsApp stored per lead</li></ul></div><div><div class="win"><div class="winbar"><i></i><i></i><i></i></div><div style="padding:22px;display:flex;flex-direction:column;gap:14px">
+ <div style="display:flex;justify-content:space-between"><b style="font-size:16px;color:#032d60">Call · Arjun Kapoor</b><span style="font-size:13px;color:#6b7588">Call 3 of 8 · 04:12</span></div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px"><div style="display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#5b6577">Disposition<div style="height:38px;border:1px solid #d5dbe5;border-radius:8px;padding:0 11px;display:flex;align-items:center;font-size:13.5px;font-weight:500;color:#1d2433;background:#fff;">Connected ▾</div></div><div style="display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#5b6577">Sub-disposition<div style="height:38px;border:1px solid #d5dbe5;border-radius:8px;padding:0 11px;display:flex;align-items:center;font-size:13.5px;font-weight:500;color:#1d2433;background:#fff;">Interested, wants a demo ▾</div></div></div>
+ <div style="font-size:12px;font-weight:700;color:#5b6577">Qualification</div>
+ <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;font-size:12.5px;font-weight:700;text-align:center">
+  <span style="background:#e3f6ec;color:#0c6b3c;border-radius:8px;padding:9px 0">Budget ✓</span><span style="background:#e3f6ec;color:#0c6b3c;border-radius:8px;padding:9px 0">Authority ✓</span><span style="background:#e3f6ec;color:#0c6b3c;border-radius:8px;padding:9px 0">Need ✓</span><span style="background:#f3f6fa;color:#6b7588;border-radius:8px;padding:9px 0">Timeline</span></div>
+ <div style="display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#5b6577">Next follow-up<div style="height:38px;border:1px solid #d5dbe5;border-radius:8px;padding:0 11px;display:flex;align-items:center;font-size:13.5px;font-weight:500;color:#1d2433;background:#fff;">Tomorrow, 11:00 · set automatically</div></div></div></div></div></div></div><div data-panel-group="t" data-panel="2" hidden><div role="tabpanel" class="split" style="align-items:center">
+<div><h3 class="h2" style="font-size:34px">A clean handoff, with a clock on it.</h3><p class="lead">The qualified lead lands in the Sales rep’s inbox with a meeting and a note. Sales accepts within 24 hours, or sends it back with one of 8 reasons.</p><ul class="ul"><li>No lead waits without an owner</li><li>Every rejection has a reason Inside Sales can learn from</li><li>Managers see what’s late before it’s lost</li></ul></div><div><div class="win"><div class="winbar"><i></i><i></i><i></i></div><div style="padding:22px;display:flex;flex-direction:column;gap:12px">
+ <b style="font-size:16px;color:#032d60">Karan’s SQL inbox</b>
+ <div style="border:2px solid #7a4fe0;border-radius:12px;padding:14px">
+  <div style="display:flex;justify-content:space-between;gap:8px"><b style="font-size:14.5px">Northwind Logistics · Mid-market</b><span class="chip c-s">19 h left</span></div>
+  <div style="font-size:13px;color:#6b7588;margin-top:4px">From Riya · meeting Mon 15:00 · “Ops head, wants fleet tracking in Q1.”</div>
+  <div style="display:flex;gap:8px;margin-top:12px"><span style="flex:1;text-align:center;background:#ff5c35;color:#fff;border-radius:8px;padding:9px;font-weight:700;font-size:13.5px">Accept</span><span style="flex:1;text-align:center;border:1px solid #d5dbe5;border-radius:8px;padding:9px;font-weight:700;font-size:13.5px">Send back with reason</span></div></div>
+ <div style="border:1px solid #e3e8f0;border-radius:12px;padding:14px;font-size:13.5px"><b>Metro Builders</b><span style="color:#6b7588"> · 22 h left</span></div>
+ <div style="font-size:12.5px;color:#6b7588">Send-back reasons: wrong contact, no budget, too small, existing customer, and 4 more.</div></div></div></div></div></div><div data-panel-group="t" data-panel="3" hidden><div role="tabpanel" class="split" style="align-items:center">
+<div><h3 class="h2" style="font-size:34px">Accepting a lead creates the account, contacts and deal.</h3><p class="lead">Everything stays linked: the original lead, every call, and each deal on the account, in one timeline.</p><ul class="ul"><li>Stages from opportunity to won, with amounts in ₹</li><li>Buying roles for each contact on the deal</li><li>Alerts for stalled deals and passed close dates</li></ul></div><div><div class="win"><div class="winbar"><i></i><i></i><i></i></div><div style="padding:22px">
+ <div style="display:flex;justify-content:space-between;margin-bottom:14px"><b style="font-size:16px;color:#032d60">Deal · Sunrise Hospitals</b><span class="chip c-a">On track</span></div>
+ <div style="display:flex;gap:4px;margin-bottom:18px"><span style="flex:1;text-align:center;font-size:11.5px;font-weight:700;padding:8px 2px;background:#ff5c35;color:#fff;border-radius:8px 0 0 8px">Opportunity</span><span style="flex:1;text-align:center;font-size:11.5px;font-weight:700;padding:8px 2px;background:#ff5c35;color:#fff;">Proposal</span><span style="flex:1;text-align:center;font-size:11.5px;font-weight:700;padding:8px 2px;background:#ffe9e2;color:#b83a17;">Negotiation</span><span style="flex:1;text-align:center;font-size:11.5px;font-weight:700;padding:8px 2px;background:#f3f6fa;color:#6b7588;border-radius:0 8px 8px 0">Won</span></div>
+ <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;font-size:12.5px;color:#6b7588">
+  <div style="background:#f6f8fb;border-radius:10px;padding:12px">Amount<br><b style="font-size:18px;color:#032d60">₹42 L</b></div>
+  <div style="background:#f6f8fb;border-radius:10px;padding:12px">Close date<br><b style="font-size:18px;color:#032d60">28 Feb</b></div>
+  <div style="background:#f6f8fb;border-radius:10px;padding:12px">Weighted<br><b style="font-size:18px;color:#032d60">₹25 L</b></div></div>
+ <div style="margin-top:14px;font-size:13px;line-height:1.7"><b>Buying team</b><br>Dr Mehta · decision maker<br>S. Iyer · finance<br>R. Nair · champion</div></div></div></div></div></div><div data-panel-group="t" data-panel="4" hidden><div role="tabpanel" class="split" style="align-items:center">
+<div><h3 class="h2" style="font-size:34px">Reports for every role, ready on day one.</h3><p class="lead">Reps see their own numbers. Managers see their team. The Head of Sales sees everything, from lead to revenue.</p><ul class="ul"><li>Funnel from lead to SQL to won</li><li>Forecast with weighted pipeline</li><li>Reports and dashboards per role</li></ul></div><div><div class="win"><div class="winbar"><i></i><i></i><i></i></div><div style="padding:22px">
+ <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;font-size:12.5px;color:#6b7588;margin-bottom:18px">
+  <div style="background:#eef6ff;border-radius:10px;padding:12px">SQLs this month<br><b style="font-size:20px;color:#032d60">80</b></div>
+  <div style="background:#ffe9e2;border-radius:10px;padding:12px">Forecast<br><b style="font-size:20px;color:#032d60">₹3.48 Cr</b></div>
+  <div style="background:#e3f6ec;border-radius:10px;padding:12px">Won<br><b style="font-size:20px;color:#032d60">₹1.12 Cr</b></div></div>
+ <b style="font-size:14px;color:#032d60">SQLs accepted by Sales, by rep</b>
+ <div style="display:flex;flex-direction:column;gap:9px;margin-top:12px;font-size:12.5px"><div style="display:grid;grid-template-columns:60px 1fr 38px;gap:10px;align-items:center"><span>Riya</span><span style="height:14px;background:#eef1f6;border-radius:7px"><span style="display:block;height:14px;width:74%;background:#0b5cff;border-radius:7px"></span></span><b>74%</b></div><div style="display:grid;grid-template-columns:60px 1fr 38px;gap:10px;align-items:center"><span>Aman</span><span style="height:14px;background:#eef1f6;border-radius:7px"><span style="display:block;height:14px;width:59%;background:#0b5cff;border-radius:7px"></span></span><b>59%</b></div><div style="display:grid;grid-template-columns:60px 1fr 38px;gap:10px;align-items:center"><span>Divya</span><span style="height:14px;background:#eef1f6;border-radius:7px"><span style="display:block;height:14px;width:81%;background:#0b5cff;border-radius:7px"></span></span><b>81%</b></div></div></div></div></div></div></div><div data-panel-group="t" data-panel="5" hidden><div role="tabpanel" class="split" style="align-items:center">
+<div><h3 class="h2" style="font-size:34px">Each person sees only what their role allows.</h3><p class="lead">Admins set what each role can view, edit and export, and can give one person extra access for a set time.</p><ul class="ul"><li>Reps can’t see each other’s leads</li><li>Exports are off by default for reps</li><li>An audit trail of every change</li></ul></div><div><div class="win"><div class="winbar"><i></i><i></i><i></i></div><div style="padding:22px">
+ <b style="font-size:16px;color:#032d60">Roles and access</b>
+ <table class="tbl" style="font-size:13px;margin-top:10px"><thead><tr><th scope="col">Can see</th><th scope="col">Rep</th><th scope="col">Manager</th><th scope="col">Head</th></tr></thead><tbody>
+ <tr><th scope="row" style="color:#1d2433;font-size:13px">Leads</th><td>Own</td><td>Team</td><td>All</td></tr>
+ <tr><th scope="row" style="color:#1d2433;font-size:13px">Deals</th><td>Own</td><td>Team</td><td>All</td></tr>
+ <tr><th scope="row" style="color:#1d2433;font-size:13px">Export</th><td style="color:#b83a17;font-weight:700">Off</td><td>Team</td><td>All</td></tr></tbody></table>
+ <div style="margin-top:14px;background:#eef6ff;border-radius:10px;padding:12px;font-size:13px"><b>Extra access for Riya:</b> team reports until 31 Mar</div></div></div></div></div></div>
+</div></section>
+
+<section class="sec" id="features" aria-labelledby="feat"><div class="wrap">
+<div class="center"><span class="eyebrow">Features</span><h2 class="h2" id="feat">Everything your sales team needs, in one place</h2>
+<p class="lead">No add-ons to stitch together. Each part links to the others, so a lead, its calls and its deal are always one click apart.</p></div>
+<div class="grid3" style="margin-top:48px"><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#0b5cff" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></span><div><h3 class="h3" style="font-size:17px">Leads</h3><p class="p" style="font-size:14.5px;margin-top:4px">Capture, score, tier and route every lead.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#089949" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span><div><h3 class="h3" style="font-size:17px">Calls and dispositions</h3><p class="p" style="font-size:14.5px;margin-top:4px">Two-click call logging with sub-reasons.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#e42527" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></svg></span><div><h3 class="h3" style="font-size:17px">Duplicate check</h3><p class="p" style="font-size:14.5px;margin-top:4px">Matches on company, domain, email and phone.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#7a4fe0" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h12"/><path d="M12 6l6 6-6 6"/><path d="M20 5v14"/></svg></span><div><h3 class="h3" style="font-size:17px">Handoff inbox</h3><p class="p" style="font-size:14.5px;margin-top:4px">24-hour SQL inbox with accept or send back.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#226db4" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/></svg></span><div><h3 class="h3" style="font-size:17px">Accounts and contacts</h3><p class="p" style="font-size:14.5px;margin-top:4px">One account per company, contacts with roles.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#ff5c35" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><div><h3 class="h3" style="font-size:17px">Deals and pipeline</h3><p class="p" style="font-size:14.5px;margin-top:4px">Stages, amounts in ₹, weighted forecast.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#f9a81d" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><h3 class="h3" style="font-size:17px">Reports and dashboards</h3><p class="p" style="font-size:14.5px;margin-top:4px">Ready-made for each role, from lead to revenue.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#032d60" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></span><div><h3 class="h3" style="font-size:17px">Roles and access</h3><p class="p" style="font-size:14.5px;margin-top:4px">Own, team or all, plus extra access per person.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#226db4" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></svg></span><div><h3 class="h3" style="font-size:17px">Sign in your way</h3><p class="p" style="font-size:14.5px;margin-top:4px">Google, mobile number with SMS code, or password.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#032d60" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3 class="h3" style="font-size:17px">Activity log</h3><p class="p" style="font-size:14.5px;margin-top:4px">Every action, sign-in and sign-out, by person and device.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#ea4335" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg></span><div><h3 class="h3" style="font-size:17px">Gmail</h3><p class="p" style="font-size:14.5px;margin-top:4px">Email leads from your own Gmail; logged on the lead.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#089949" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><h3 class="h3" style="font-size:17px">Status and speed</h3><p class="p" style="font-size:14.5px;margin-top:4px">Live status and your team’s response times.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#0c6b3c" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg></span><div><h3 class="h3" style="font-size:17px">Open API</h3><p class="p" style="font-size:14.5px;margin-top:4px">93 REST endpoints, API keys and signed webhooks.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#b83a17" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></span><div><h3 class="h3" style="font-size:17px">Quotes with GST</h3><p class="p" style="font-size:14.5px;margin-top:4px">CGST, SGST or IGST worked out, with discount approval.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#25a35a" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg></span><div><h3 class="h3" style="font-size:17px">WhatsApp</h3><p class="p" style="font-size:14.5px;margin-top:4px">Approved templates, sent only with consent.</p></div></div><div class="card" style="display:flex;gap:16px;padding:24px"><span class="ico" style="background:#5b34b8" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><div><h3 class="h3" style="font-size:17px">Mobile app <span class="chip c-soon" style="font-size:11px;padding:2px 8px;margin-left:4px">Coming soon</span></h3><p class="p" style="font-size:14.5px;margin-top:4px">Visits, check-ins and voice notes.</p></div></div></div>
+</div></section>
+
+<section class="sec soft" id="teams" aria-labelledby="teamh"><div class="wrap">
+<div class="center"><span class="eyebrow">Made for each role</span><h2 class="h2" id="teamh">Every team gets its own workspace</h2></div>
+<div class="grid3" style="margin-top:48px"><div class="card" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><div style="height:8px;background:#0b5cff"></div><div style="padding:30px">
+<span class="chip c-is">For Inside Sales</span><h3 class="h3" style="font-size:23px;margin-top:16px">A day that runs itself, call after call.</h3><ul class="ul"><li>A call queue sorted by score and due follow-ups</li><li>Dispositions that move the lead on their own</li><li>Your leads stay yours: no one else sees them</li><li>A reason every time Sales sends a lead back</li></ul></div></div><div class="card" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><div style="height:8px;background:#ff5c35"></div><div style="padding:30px">
+<span class="chip c-s">For Sales</span><h3 class="h3" style="font-size:23px;margin-top:16px">Only qualified meetings, and everything to close them.</h3><ul class="ul"><li>An SQL inbox with the note and the meeting time</li><li>Accounts, contacts and deals linked in one view</li><li>A forecast by commit, best case and pipeline</li><li>Stalled-deal and renewal alerts</li></ul></div></div><div class="card" style="padding:0;overflow:hidden;display:flex;flex-direction:column"><div style="height:8px;background:#7a4fe0"></div><div style="padding:30px">
+<span class="chip c-h">For managers and admins</span><h3 class="h3" style="font-size:23px;margin-top:16px">See the whole funnel and set the rules.</h3><ul class="ul"><li>Team reports and dashboards for each role</li><li>Reassign leads and approve exports</li><li>Set roles and extra access per person</li><li>Change stages, reasons and fields without code</li></ul></div></div></div>
+</div></section>
+
+<section class="sec navy" aria-labelledby="facts"><div class="wrap">
+<h2 class="h2 center" id="facts" style="font-size:34px">Rules that are built in, not bolted on</h2>
+<div class="grid4" style="margin-top:44px;text-align:center"><div><div style="font-size:56px;font-weight:800;color:#9cc3ff;letter-spacing:-.03em">24 h</div><p style="color:#c9d6ea;font-size:16px;margin:6px 0 0">for Sales to accept or send back a lead</p></div><div><div style="font-size:56px;font-weight:800;color:#c4b1ff;letter-spacing:-.03em">8</div><p style="color:#c9d6ea;font-size:16px;margin:6px 0 0">send-back reasons, so feedback is clear</p></div><div><div style="font-size:56px;font-weight:800;color:#ffb29c;letter-spacing:-.03em">6</div><p style="color:#c9d6ea;font-size:16px;margin:6px 0 0">roles, each with its own view and reports</p></div><div><div style="font-size:56px;font-weight:800;color:#9be3b8;letter-spacing:-.03em">93</div><p style="color:#c9d6ea;font-size:16px;margin:6px 0 0">API endpoints for your forms and tools</p></div></div>
+</div></section>
+
+<section class="sec" aria-labelledby="india"><div class="wrap split">
+<div><span class="eyebrow">Built for India</span><h2 class="h2" id="india">Made for how Indian B2B teams sell</h2>
+<p class="lead">Rupees in lakh and crore, an April-to-March year, IST, and consent built around the DPDP Act.</p>
+<ul class="ul"><li>Amounts in ₹ with lakh and crore</li><li>Fiscal year from April to March, and working Saturdays</li><li>Consent for calls, email and WhatsApp stored per lead</li><li>Data hosted in an Indian cloud region</li><li>GST quotes with CGST, SGST or IGST and GSTIN checks</li></ul></div>
+<div><div class="win" style="max-width:520px;margin-left:auto" role="img" aria-label="A sample quote in rupees with CGST and SGST"><div class="winbar"><i></i><i></i><i></i></div><div style="padding:26px;font-size:14px">
+<div style="display:flex;justify-content:space-between"><b style="font-size:17px;color:#032d60">Quote Q-1042</b><span class="chip c-a">Approved</span></div>
+<div style="color:#6b7588;margin-top:4px">Sunrise Hospitals · Pune, Maharashtra</div>
+<div style="margin-top:18px;display:flex;flex-direction:column;gap:9px">
+<div style="display:flex;justify-content:space-between"><span>Growth plan, 40 users, 12 months</span><b>₹38,40,000</b></div>
+<div style="display:flex;justify-content:space-between;color:#6b7588"><span>CGST 9%</span><span>₹3,45,600</span></div>
+<div style="display:flex;justify-content:space-between;color:#6b7588"><span>SGST 9%</span><span>₹3,45,600</span></div>
+<div style="display:flex;justify-content:space-between;border-top:1px solid #e3e8f0;padding-top:10px;font-size:17px"><b>Total</b><b style="color:#032d60">₹45.31 L</b></div></div></div></div></div>
+</div></section>
+
+
+<section class="sec" id="speed" aria-labelledby="speedh"><div class="wrap split">
+<div><span class="eyebrow">Status and speed</span><h2 class="h2" id="speedh">See exactly how fast Pipeline is for your team</h2>
+<p class="lead">Every company gets a live Status and speed page inside the app. No guessing whether it’s us or your internet.</p>
+<ul class="ul"><li>Is each part of Pipeline up right now</li><li>Your company’s response times for the last hour and the last 24 hours, by part of the app</li><li>A one-click test that splits a slow screen into your internet and our servers</li><li>Timing on every API answer, and a public status check for your IT team’s monitoring</li></ul></div>
+<div><div class="win" role="img" aria-label="Example of the Status and speed page: all systems working, typical response 84 milliseconds, slowest 5 percent 210 milliseconds"><div class="winbar"><i></i><i></i><i></i></div><div style="padding:22px">
+<div style="background:#e3f6ec;border:1px solid #b6e2c8;border-radius:10px;padding:10px 14px;font-weight:700;color:#0c4f2e;font-size:14px">● All systems are working</div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;font-size:12.5px;color:#6b7588">
+<div style="background:#f6f8fb;border-radius:10px;padding:12px">Typical<br><b style="font-size:20px;color:#032d60">84 ms</b></div>
+<div style="background:#f6f8fb;border-radius:10px;padding:12px">Slowest 5%<br><b style="font-size:20px;color:#032d60">210 ms</b></div>
+<div style="background:#f6f8fb;border-radius:10px;padding:12px">Your internet<br><b style="font-size:20px;color:#032d60">46 ms</b></div></div>
+<svg viewBox="0 0 400 90" style="width:100%;margin-top:16px" aria-hidden="true"><line x1="0" x2="400" y1="30" y2="30" stroke="#089949" stroke-dasharray="4 4"/>
+<polyline fill="none" stroke="#ff5c35" stroke-width="2.5" points="0,52 40,48 80,55 120,44 160,50 200,38 240,47 280,51 320,42 360,49 400,46"/>
+<polyline fill="none" stroke="#0b5cff" stroke-width="2.5" points="0,74 40,72 80,75 120,70 160,73 200,68 240,72 280,74 320,69 360,72 400,71"/></svg>
+<p style="font-size:12px;color:#6b7588;margin:8px 0 0">Example values. Green line: 300 ms target.</p></div></div></div>
+</div></section>
+<section class="sec soft" aria-labelledby="cmp"><div class="wrap">
+<div class="center"><span class="eyebrow">Compare</span><h2 class="h2" id="cmp">Why teams switch to Pipeline</h2></div>
+<div class="card" style="margin-top:44px;padding:8px 8px 0;overflow:auto"><table class="tbl" style="min-width:640px"><thead><tr><th scope="col" style="width:40%"></th><th scope="col">Spreadsheets</th><th scope="col">A general CRM</th><th scope="col" style="background:#f3f8ff;color:#0b5cff;font-size:15px">Pipeline</th></tr></thead><tbody><tr><th scope="row" style="color:#1d2433;font-size:15px;font-weight:600">A timed handoff between two teams</th><td><span style="color:#8a94a6">✕ No</span></td><td><span style="color:#8a5a00">Needs setup</span></td><td style="background:#f3f8ff"><span style="color:#0c6b3c;font-weight:700">✓ Yes</span></td></tr><tr><th scope="row" style="color:#1d2433;font-size:15px;font-weight:600">Duplicates flagged as you type</th><td><span style="color:#8a94a6">✕ No</span></td><td><span style="color:#8a5a00">Needs setup</span></td><td style="background:#f3f8ff"><span style="color:#0c6b3c;font-weight:700">✓ Yes</span></td></tr><tr><th scope="row" style="color:#1d2433;font-size:15px;font-weight:600">Reps can’t see each other’s leads</th><td><span style="color:#8a94a6">✕ No</span></td><td><span style="color:#8a5a00">Needs setup</span></td><td style="background:#f3f8ff"><span style="color:#0c6b3c;font-weight:700">✓ Yes</span></td></tr><tr><th scope="row" style="color:#1d2433;font-size:15px;font-weight:600">A reason for every rejected lead</th><td><span style="color:#8a94a6">✕ No</span></td><td><span style="color:#8a5a00">Needs setup</span></td><td style="background:#f3f8ff"><span style="color:#0c6b3c;font-weight:700">✓ Yes</span></td></tr><tr><th scope="row" style="color:#1d2433;font-size:15px;font-weight:600">₹ amounts, lakh and crore, Indian fiscal year</th><td><span style="color:#8a5a00">Needs setup</span></td><td><span style="color:#8a5a00">Needs setup</span></td><td style="background:#f3f8ff"><span style="color:#0c6b3c;font-weight:700">✓ Yes</span></td></tr><tr><th scope="row" style="color:#1d2433;font-size:15px;font-weight:600">Reports set per role</th><td><span style="color:#8a94a6">✕ No</span></td><td><span style="color:#0c6b3c;font-weight:700">✓ Yes</span></td><td style="background:#f3f8ff"><span style="color:#0c6b3c;font-weight:700">✓ Yes</span></td></tr><tr><th scope="row" style="color:#1d2433;font-size:15px;font-weight:600">Open REST API</th><td><span style="color:#8a94a6">✕ No</span></td><td><span style="color:#0c6b3c;font-weight:700">✓ Yes</span></td><td style="background:#f3f8ff"><span style="color:#0c6b3c;font-weight:700">✓ Yes</span></td></tr></tbody></table></div>
+</div></section>
+
+<section class="sec" aria-labelledby="devh"><div class="wrap split">
+<div><span class="eyebrow">For developers</span><h2 class="h2" id="devh">Connect your website in an afternoon</h2>
+<p class="lead">Send leads from your website forms, events and tools straight into Pipeline with a simple REST API. The same duplicate check and access rules apply.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px"><a class="btn btn-g" href="developers.html">Read the API docs</a></div></div>
+<div><pre class="code mono"><span class="c"># Create a lead from your website form</span>
+curl -X POST https://[YOUR-DOMAIN]/api/leads/leads \
+  -H <span class="s">"Authorization: Bearer $TOKEN"</span> \
+  -d <span class="s">'{"name":"Arjun Kapoor","company":"Northwind Logistics",
+       "email":"arjun@northwind.in","source":"website"}'</span>
+
+<span class="c"># 201 Created, or 409 if it's a duplicate</span>
+{ <span class="k">"id"</span>: <span class="s">"ld_8f2c"</span>, <span class="k">"stage"</span>: <span class="s">"new"</span>, <span class="k">"owner_id"</span>: <span class="s">"u_riya"</span> }</pre></div>
+</div></section>
+
+<section class="sec sky" id="pricing" aria-labelledby="priceh"><div class="wrap">
+<div class="center"><span class="eyebrow">Pricing</span><h2 class="h2" id="priceh">Simple pricing, per user, in rupees</h2>
+<div role="group" aria-label="Billing period" style="display:inline-flex;background:#fff;border:1px solid #d5dbe5;border-radius:999px;padding:4px;margin-top:26px">
+<button type="button" id="bill-m" aria-pressed="true" data-on="min-height:44px;padding:0 20px;border-radius:999px;border:0;font-weight:700;font-size:14.5px;cursor:pointer;font-family:inherit;background:#032d60;color:#fff" data-off="min-height:44px;padding:0 20px;border-radius:999px;border:0;font-weight:700;font-size:14.5px;cursor:pointer;font-family:inherit;background:transparent;color:#032d60" style="min-height:44px;padding:0 20px;border-radius:999px;border:0;font-weight:700;font-size:14.5px;cursor:pointer;font-family:inherit;background:#032d60;color:#fff">Monthly</button><button type="button" id="bill-y" aria-pressed="false" data-on="min-height:44px;padding:0 20px;border-radius:999px;border:0;font-weight:700;font-size:14.5px;cursor:pointer;font-family:inherit;background:#032d60;color:#fff" data-off="min-height:44px;padding:0 20px;border-radius:999px;border:0;font-weight:700;font-size:14.5px;cursor:pointer;font-family:inherit;background:transparent;color:#032d60" style="min-height:44px;padding:0 20px;border-radius:999px;border:0;font-weight:700;font-size:14.5px;cursor:pointer;font-family:inherit;background:transparent;color:#032d60">Yearly · save [X]%</button></div></div>
+<div class="grid3" style="margin-top:40px"><div class="card" style="padding:32px;display:flex;flex-direction:column;"><span style="height:29px;margin-bottom:12px"></span><h3 class="h3" style="font-size:22px">Starter</h3><div style="font-size:40px;font-weight:800;color:#032d60;margin-top:14px">₹[PRICE]</div><div style="font-size:14px;color:#6b7588;min-height:20px"><span data-per>per user / month, billed monthly</span></div><p class="p">For one Inside Sales team leaving spreadsheets.</p><ul class="ul" style="flex:1"><li>Leads, calls and dispositions</li><li>Duplicate check and import</li><li>Standard reports</li></ul><a class="btn btn-g" href="demo.html" style="margin-top:28px">Book a demo</a></div><div class="card" style="padding:32px;display:flex;flex-direction:column;border:2px solid #ff5c35;box-shadow:0 20px 50px rgba(255,92,53,.15)"><span class="chip c-s" style="align-self:flex-start;margin-bottom:12px">Most popular</span><h3 class="h3" style="font-size:22px">Growth</h3><div style="font-size:40px;font-weight:800;color:#032d60;margin-top:14px">₹[PRICE]</div><div style="font-size:14px;color:#6b7588;min-height:20px"><span data-per>per user / month, billed monthly</span></div><p class="p">For Inside Sales and Sales, with the full handoff.</p><ul class="ul" style="flex:1"><li>Everything in Starter</li><li>SQL inbox, accept and send back</li><li>Accounts, contacts and deals</li><li>Forecast and role reports</li></ul><a class="btn btn-o" href="demo.html" style="margin-top:28px">Book a demo</a></div><div class="card" style="padding:32px;display:flex;flex-direction:column;"><span style="height:29px;margin-bottom:12px"></span><h3 class="h3" style="font-size:22px">Enterprise</h3><div style="font-size:40px;font-weight:800;color:#032d60;margin-top:14px">Talk to us</div><div style="font-size:14px;color:#6b7588;min-height:20px">Custom terms</div><p class="p">For large teams with strict controls.</p><ul class="ul" style="flex:1"><li>Everything in Growth</li><li>Extra access per person and audit</li><li>Open API and hosting in India</li><li>Dedicated onboarding</li></ul><a class="btn btn-g" href="demo.html" style="margin-top:28px">Talk to sales</a></div></div>
+<p class="center" style="color:#6b7588;font-size:14px;margin-top:22px">Prices exclude GST.</p>
+</div></section>
+
+<section class="sec" aria-labelledby="faqh"><div class="wrap" style="max-width:860px">
+<h2 class="h2 center" id="faqh">Questions teams ask first</h2><div style="margin-top:36px"><details class="faq"><summary>What is Pipeline, in one line?</summary><p class="p" style="margin-top:12px;max-width:760px">A CRM for companies with two sales teams: Inside Sales finds and qualifies leads, Sales closes them, and Pipeline makes the handoff between them clean and timed.</p></details><details class="faq"><summary>We run on spreadsheets today. How do we move?</summary><p class="p" style="margin-top:12px;max-width:760px">Import your lists as CSV. Pipeline checks every row for duplicates and assigns owners, and we help you map your stages during onboarding.</p></details><details class="faq"><summary>Can one rep see another rep’s leads?</summary><p class="p" style="margin-top:12px;max-width:760px">No. Reps see only their own leads. Managers see their team, and the Head of Sales sees everything. Admins can give one person extra access for a set time.</p></details><details class="faq"><summary>What happens when Sales rejects a lead?</summary><p class="p" style="margin-top:12px;max-width:760px">Sales picks one of 8 reasons, such as wrong contact or no budget. The lead goes back to the Inside Sales rep with the reason, and it counts in their reports.</p></details><details class="faq"><summary>Can we connect our website forms?</summary><p class="p" style="margin-top:12px;max-width:760px">Yes. The open API lets your website, landing pages and tools create leads directly, with the same duplicate check.</p></details><details class="faq"><summary>Where is our data stored?</summary><p class="p" style="margin-top:12px;max-width:760px">In an Indian cloud region. You can export your data or reach it through the API at any time.</p></details></div>
+</div></section>
+
+<section style="padding:0 24px 96px"><div style="max-width:1200px;margin:0 auto;border-radius:28px;padding:64px 48px;background:linear-gradient(120deg,#0b5cff 0%,#7a4fe0 55%,#ff5c35 100%);color:#fff;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between">
+<div style="max-width:640px"><h2 class="h2" style="color:#fff">See your own handoff in Pipeline.</h2><p style="font-size:18px;line-height:1.6;margin:12px 0 0;color:#eef3ff">In 30 minutes we set it up with your stages and your team structure.</p></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-w" href="demo.html">Book a free demo</a><a class="btn btn-wl" href="about.html">About the product</a></div>
+</div></section>
+<footer class="navy foot" style="padding:72px 0 36px"><div class="wrap"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:36px"><div style="grid-column:span 1"><div style="display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px"><span aria-hidden="true" style="display:inline-flex;gap:3px;align-items:flex-end"><span style="width:9px;height:18px;background:#0b5cff;border-radius:3px"></span><span style="width:9px;height:24px;background:#7a4fe0;border-radius:3px"></span><span style="width:9px;height:14px;background:#ff5c35;border-radius:3px"></span></span>Pipeline</div><p style="color:#c9d6ea;font-size:14.5px;line-height:1.6;margin:14px 0 0">The CRM for Inside Sales and Sales teams.</p></div><div><h2 style="font-size:14px;color:#fff;margin:0 0 14px">Product</h2><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px"><li><a href="index.html#tour">Product tour</a></li><li><a href="index.html#features">Features</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="about.html#roadmap">What’s new</a></li></ul></div><div><h2 style="font-size:14px;color:#fff;margin:0 0 14px">Teams</h2><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px"><li><a href="index.html#teams">Inside Sales</a></li><li><a href="index.html#teams">Sales</a></li><li><a href="index.html#teams">Managers and admins</a></li></ul></div><div><h2 style="font-size:14px;color:#fff;margin:0 0 14px">Developers</h2><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px"><li><a href="developers.html">API overview</a></li><li><a href="developers.html#endpoints">Endpoints</a></li><li><a href="developers.html#hosting">Hosting</a></li></ul></div><div><h2 style="font-size:14px;color:#fff;margin:0 0 14px">Company</h2><ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px"><li><a href="about.html">About the product</a></li><li><a href="demo.html">Book a demo</a></li><li><a href="demo.html">Contact</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Terms</a></li></ul></div></div><p style="border-top:1px solid #1e4a85;margin:48px 0 0;padding-top:24px;color:#9fb3d1;font-size:13.5px">© [YEAR] [YOUR COMPANY NAME] · [REGISTERED ADDRESS] · GSTIN [YOUR GSTIN]</p></div></footer>
+</div>
+<script>
+(function(){
+  // Tabs: one panel visible at a time.
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var g=group.getAttribute('data-tabs');
+    var btns=document.querySelectorAll('[data-tab-group="'+g+'"]');
+    var panels=document.querySelectorAll('[data-panel-group="'+g+'"]');
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var n=b.getAttribute('data-tab');
+      btns.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on?'true':'false');x.setAttribute('style',x.getAttribute(on?'data-on':'data-off'));});
+      panels.forEach(function(p){p.hidden=p.getAttribute('data-panel')!==n;});
+    });});
+  });
+  // Monthly / yearly prices.
+  var m=document.getElementById('bill-m'),y=document.getElementById('bill-y');
+  if(m&&y){
+    var set=function(yearly){
+      m.setAttribute('aria-pressed',yearly?'false':'true');y.setAttribute('aria-pressed',yearly?'true':'false');
+      m.setAttribute('style',m.getAttribute(yearly?'data-off':'data-on'));y.setAttribute('style',y.getAttribute(yearly?'data-on':'data-off'));
+      document.querySelectorAll('[data-per]').forEach(function(e){e.textContent=yearly?'per user / month, billed yearly':'per user / month, billed monthly';});
+    };
+    m.addEventListener('click',function(){set(false);});y.addEventListener('click',function(){set(true);});
+  }
+  // Demo request: opens the visitor's email app, addressed to the sales team.
+  var f=document.getElementById('demo-form');
+  if(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var to=f.getAttribute('data-to'),d=new FormData(f),lines=[];
+      d.forEach(function(v,k){if(v)lines.push(k+': '+v);});
+      location.href='mailto:'+to+'?subject='+encodeURIComponent('Pipeline CRM demo request')+'&body='+encodeURIComponent(lines.join('\n'));
+      document.getElementById('demo-sent').hidden=false;f.hidden=true;
+    });
+    var again=document.getElementById('demo-again');
+    if(again)again.addEventListener('click',function(){document.getElementById('demo-sent').hidden=true;f.hidden=false;});
+  }
+})();
+</script>
+</body>
+</html>
