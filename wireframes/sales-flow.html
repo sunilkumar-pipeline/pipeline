@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales flow — Inside Sales to Sales · Wireframes</title><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#f3f5fb;color:#0f172a;-webkit-font-smoothing:antialiased}
+.top{background:#fff;border-bottom:1px solid #e6e9f2}.top .in{max-width:960px;margin:0 auto;padding:12px 24px}
+.top a{text-decoration:none;color:#475569;font-weight:600;font-size:14px;border:1px solid #dfe3ec;border-radius:10px;padding:7px 12px;display:inline-block}
+main{max-width:960px;margin:0 auto;padding:36px 24px 70px}
+.eyebrow{font-size:13px;font-weight:700;color:#c2410c;text-transform:uppercase;letter-spacing:.06em}
+h1{font-size:34px;margin:6px 0 8px;letter-spacing:-.02em}.sub{color:#64748b;margin:0 0 26px;font-size:16px}
+.flow{display:grid;grid-template-columns:5fr 4fr;gap:14px;margin-bottom:34px}
+.lane{border-radius:16px;padding:16px}.lane.is{background:#eef0ff}.lane.s{background:#fff1e8}
+.who{font-weight:800;margin-bottom:10px}.is .who{color:#3730a3}.s .who{color:#c2410c}
+.lane ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lane li{background:#fff;border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:center;font-weight:600;font-size:14px;box-shadow:0 1px 2px rgba(15,23,42,.06)}
+.lane li b{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;color:#fff;flex:none}
+.is li b{background:#4f46e5}.s li b{background:#ea580c}
+.doc{background:#fff;border:1px solid #e6e9f2;border-radius:18px;padding:8px 34px 30px}
+.doc h2{font-size:21px;margin:30px 0 10px;padding-top:22px;border-top:1px solid #eef0f5}.doc h2:first-child{border-top:0;padding-top:8px}
+.doc p,.doc li{line-height:1.65;color:#334155;font-size:15px}.doc strong{color:#0f172a}
+@media (max-width:700px){.flow{grid-template-columns:1fr}.doc{padding:4px 18px 20px}h1{font-size:27px}}
+</style></head><body>
+<header class="top"><div class="in"><a href="index.html">‹ All wireframes</a></div></header>
+<main>
+<div class="eyebrow">Process · 9 steps</div>
+<h1>Sales flow — Inside Sales to Sales</h1>
+<p class="sub">How a lead moves from first contact with Inside Sales to a closed deal with Sales, and back again when needed.</p>
+<div class="flow"><div class="lane is"><div class="who">Inside Sales</div><ol><li><b>1</b>Lead sourcing</li><li><b>2</b>Hunting</li><li><b>3</b>Enter in the tool</li><li><b>4</b>Calling</li><li><b>5</b>Book meeting & hand off</li></ol></div><div class="lane s"><div class="who">Sales</div><ol><li><b>6</b>Accept & discovery</li><li><b>7</b>Demo & proposal</li><li><b>8</b>Negotiation</li><li><b>9</b>Close: Won / Lost</li></ol></div></div>
+<article class="doc"><h2>Inside Sales Team</h2>
+<ol>
+<li><strong>Lead sourcing</strong> – inbound (forms, events, referrals) and outbound (LinkedIn Sales Navigator, data providers). Every lead gets a source tag.</li>
+<li><strong>Hunting</strong> – research the decision maker, contact details, company fit and buying triggers, then score against the ICP. Not a fit → park it with a reason.</li>
+<li><strong>Entering in the tool</strong> – check for duplicates, create account, contact and lead in the CRM, assign an owner. Status: New.</li>
+<li><strong>Calling</strong> – 6–8 touches over 2–3 weeks (call, email, LinkedIn). Log every outcome and qualify with BANT. Not qualified → Nurture, call again in 60–90 days.</li>
+<li><strong>Book meeting and hand off</strong> – book the meeting in the sales rep's calendar, write a handoff note, change the owner. Status: SQL.</li>
+</ol>
+<h2>Sales Team</h2>
+<ol>
+<li><strong>Accept and discovery</strong> – accept or reject within 24h (a rejection needs a reason), run discovery, convert to Opportunity.</li>
+<li><strong>Demo and proposal</strong> – log the quote.</li>
+<li><strong>Negotiation</strong> – log revised quotes and approvals.</li>
+<li><strong>Close</strong> – Won → hand over to onboarding. Lost → record the reason and send the lead back to Inside Sales after 3–6 months.</li>
+</ol>
+<h2>CRM status ladder</h2>
+<p>New → Contacted → Qualified → SQL (Inside Sales) → Opportunity → Proposal sent → Negotiation → Won/Lost (Sales)</p>
+<h2>Sales sends leads back to Inside Sales (one reason is required)</h2>
+<p>Wrong contact · Need more contacts (the deal stays with Sales) · Missed meeting (rebook within 48h) · Not qualified enough · Wrong timing · No budget · Wrong segment or territory · Deal lost, keep warm (call again after 6 months). Each reason sets the new status, the date to contact again and a task for the rep who sourced the lead.</p>
+<h2>How leads, accounts and deals link</h2>
+<ul>
+<li>A lead is linked to an account by its email domain. There is one account per company, and a new account is only created when a lead with no match is qualified.</li>
+<li>When Sales accepts an SQL, the lead becomes a contact on the account and a deal opens with that contact as the main contact. The lead is kept and marked Converted.</li>
+<li>An account has many contacts, deals and leads. A contact can be on several deals, with a role on each.</li>
+<li>Every deal keeps a link to its source lead and the Inside Sales rep who sourced it.</li>
+<li>Calls, emails and meetings are logged once and show on the lead or contact, the account and any open deal.</li>
+<li>When a deal is sent back or lost, the deal keeps its history and the source lead reopens for the same rep.</li>
+<li>When two accounts are merged, everything on them moves to the one that is kept.</li>
+<li>An account shows other reps' open leads only as a count.</li>
+</ul>
+<h2>Ownership transfers, sequences and files</h2>
+<ul>
+<li><strong>Sequences:</strong> managers build multi-step sequences (call, email, WhatsApp, LinkedIn, task) and reps enrol leads one by one or in bulk. A step moves on when the matching activity is logged; a booked meeting or a handoff stops the sequence.</li>
+<li><strong>Transfer of ownership:</strong> managers reassign leads (within Inside Sales), and accounts and deals (within Sales), one at a time or in bulk, with a reason. Moving an account can move its open deals too.</li>
+<li><strong>Everything is recorded:</strong> every change, call, email, file and owner move shows in the record's history with who did it and when.</li>
+<li><strong>Files:</strong> proposals, contracts, purchase orders and photos of documents can be uploaded on leads, accounts and deals.</li>
+<li><strong>Bulk upload:</strong> Excel or CSV for leads, accounts, contacts and deals, with column matching, a dry-run check and the company's own custom fields.</li>
+</ul>
+<h2>Dispositions</h2>
+<p>Leads, accounts and deals each have a Disposition dropdown and a required Sub-disposition dropdown. The choice decides what happens next.</p>
+<ul>
+<li><strong>Lead (call):</strong> Connected: Interested – meeting booked, Interested – call back, Not interested, Wrong person, Not a fit. Not connected: No answer, Voicemail, Wrong number, Do not call.</li>
+<li><strong>Account:</strong> Prospect – working, Prospect – nurture, Customer – active, Customer – at risk, Former customer, Not a fit, Do not contact, Duplicate – merged.</li>
+<li><strong>Deal:</strong> Open: on track, stalled, On hold, Sent back to Inside Sales. Closed: Won, Lost (with reasons).</li>
+</ul>
+<p>Admins can add their own dispositions and fields.</p>
+<h2>Who sees what</h2>
+<ul>
+<li>Inside Sales reps see only their own leads. Other reps' leads are hidden.</li>
+<li>Only managers see team reports. Reps can't export to CSV.</li>
+<li>Duplicates are checked across everyone's records using email, phone and website domain. A match is highlighted in red and blocks saving. If another rep owns the match, the rep sees only "owned by another rep" and can ask the manager for a transfer.</li>
+</ul>
+<h2>Reports</h2>
+<ul>
+<li><strong>Inside Sales:</strong> activity, lead funnel, results by lead source, reasons Sales sent leads back, duplicates caught, data quality. Team view for the manager only.</li>
+<li><strong>Sales:</strong> won vs target, forecast, win rate, deal size, sales cycle, reasons deals were lost, results by account size, handoff health. Team view for the manager only.</li>
+</ul>
+<h2>Rules</h2>
+<ul>
+<li>If it isn't in the CRM, it didn't happen.</li>
+<li>No handoff without a booked meeting and a handoff note.</li>
+<li>Every rejected SQL gets a reason.</li>
+<li>Both teams sync weekly to review rejected and lost deals.</li>
+<li>Lost and Nurture leads go back to Inside Sales with a date to contact them again.</li>
+</ul></article>
+</main></body></html>

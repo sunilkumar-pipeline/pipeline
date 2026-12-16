@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline CRM — Sales team UI · Wireframes</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:#e9ecf4;color:#0f172a;display:grid;grid-template-columns:300px 1fr;grid-template-rows:auto 1fr;-webkit-font-smoothing:antialiased}
+header{grid-column:1/-1;background:#fff;border-bottom:1px solid #e2e6ef;display:flex;align-items:center;gap:12px;padding:10px 18px}
+header a.back{text-decoration:none;color:#475569;font-weight:600;font-size:14px;border:1px solid #dfe3ec;border-radius:10px;padding:7px 12px}
+header h1{font-size:16px;margin:0}
+header .sub{color:#64748b;font-size:13px}
+header .sp{flex:1}
+header button,header a.btn{font:inherit;font-size:14px;font-weight:600;border:1px solid #dfe3ec;background:#fff;border-radius:10px;padding:7px 12px;cursor:pointer;color:#0f172a;text-decoration:none}
+nav{background:#fff;border-right:1px solid #e2e6ef;overflow:auto;padding:12px 10px 30px}
+nav h2{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#94a3b8;margin:16px 10px 6px}
+nav button{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;font:inherit;font-size:14px;border:0;background:none;padding:8px 10px;border-radius:9px;cursor:pointer;color:#334155}
+nav button small{color:#94a3b8;font-size:12px;min-width:18px}
+nav button:hover{background:#f4f6fb}
+nav button[aria-current=true]{background:#eef0ff;color:#3730a3;font-weight:600}
+.stage{overflow:auto;padding:24px;display:flex;justify-content:center;align-items:flex-start}
+.frame{background:#fff;border-radius:12px;box-shadow:0 10px 40px rgba(15,23,42,.12);overflow:hidden;transform-origin:top center;flex:none}
+.frame.phone{border-radius:36px;border:10px solid #0f172a}
+iframe{border:0;display:block}
+:focus-visible{outline:2px solid #4f46e5;outline-offset:2px}
+@media (max-width:800px){body{grid-template-columns:1fr;grid-template-rows:auto auto 1fr}nav{max-height:180px;border-right:0;border-bottom:1px solid #e2e6ef}}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html">‹ All wireframes</a>
+  <div><h1>Pipeline CRM — Sales team UI</h1><div class="sub" id="where"></div></div>
+  <span class="sp"></span>
+  <button type="button" id="prev" aria-label="Previous screen">‹ Prev</button>
+  <button type="button" id="next" aria-label="Next screen">Next ›</button>
+  <button type="button" id="fit" aria-pressed="true">Fit to width</button>
+  <a class="btn" id="open" target="_blank" rel="noopener">Open full size</a>
+</header>
+<nav id="nav" aria-label="Screens"></nav>
+<div class="stage" id="stage"><div class="frame" id="frame"><iframe id="f" title="Screen"></iframe></div></div>
+<script>
+const S=[{"g": "Start here", "id": "Coverage", "t": "Feature map \u00b7 start here", "w": 1440, "h": 1800}, {"g": "Start here", "id": "RecordLinks", "t": "How leads, accounts and deals link", "w": 1440, "h": 1000}, {"g": "Start here", "id": "CornerCases", "t": "Corner cases, reminders and segmentation rules", "w": 1440, "h": 1832}, {"g": "Start here", "id": "AccessRules", "t": "Who sees what \u00b7 duplicate check", "w": 1440, "h": 1292}, {"g": "Inside Sales", "id": "Main", "t": "Inside Sales \u00b7 My day", "w": 1440, "h": 1492}, {"g": "Inside Sales", "id": "LeadList", "t": "Inside Sales \u00b7 Lead list, views and import", "w": 1440, "h": 1300}, {"g": "Inside Sales", "id": "LeadDetail", "t": "Inside Sales \u00b7 Lead and call screen", "w": 1440, "h": 1492}, {"g": "Inside Sales", "id": "InsideReports", "t": "Inside Sales \u00b7 Reports", "w": 1440, "h": 1312}, {"g": "Sales", "id": "SalesHome", "t": "Sales \u00b7 SQL inbox and deal pipeline", "w": 1440, "h": 1312}, {"g": "Sales", "id": "Account", "t": "Sales \u00b7 Account, contacts and deals", "w": 1440, "h": 1512}, {"g": "Sales", "id": "DealDetail", "t": "Sales \u00b7 Deal with linked records", "w": 1440, "h": 1312}, {"g": "Sales", "id": "Quote", "t": "Sales \u00b7 Quote builder", "w": 1440, "h": 1240}, {"g": "Sales", "id": "Forecast", "t": "Sales \u00b7 Forecast and quota", "w": 1440, "h": 1400}, {"g": "Sales", "id": "SendBack", "t": "Sales \u00b7 Send back to Inside Sales", "w": 1440, "h": 1312}, {"g": "Sales", "id": "Customers", "t": "Sales \u00b7 Customers and renewals", "w": 1440, "h": 1120}, {"g": "Sales", "id": "SalesReports", "t": "Sales \u00b7 Reports", "w": 1440, "h": 1312}, {"g": "Both teams", "id": "Inbox", "t": "Both teams \u00b7 Tasks, calendar and inbox", "w": 1440, "h": 1380}, {"g": "Both teams", "id": "Approvals", "t": "Both teams \u00b7 Approvals and alerts", "w": 1440, "h": 1160}, {"g": "Both teams", "id": "Dispositions", "t": "Dispositions \u00b7 master list", "w": 1440, "h": 1632}, {"g": "Admin and setup", "id": "Routing", "t": "Setup \u00b7 Routing, scoring and cadences", "w": 1440, "h": 1280}, {"g": "Admin and setup", "id": "Admin", "t": "Setup \u00b7 Users, security and data", "w": 1440, "h": 1520}, {"g": "Admin and setup", "id": "AdminUsers", "t": "Admin \u00b7 Users, roles and personal access", "w": 1440, "h": 1500}, {"g": "Admin and setup", "id": "Settings", "t": "Admin \u00b7 Settings", "w": 1440, "h": 2360}, {"g": "Admin and setup", "id": "ReportBuilder", "t": "Admin \u00b7 Report builder with sharing", "w": 1440, "h": 1440}, {"g": "Admin and setup", "id": "RoleDash", "t": "Admin \u00b7 Dashboards by role", "w": 1440, "h": 1240}, {"g": "Mobile", "id": "MobileToday", "t": "Mobile \u00b7 Today for field sales", "w": 390, "h": 844}, {"g": "Mobile", "id": "MobileVisit", "t": "Mobile \u00b7 Visit check-in and log", "w": 390, "h": 844}];
+const nav=document.getElementById('nav'),f=document.getElementById('f'),frame=document.getElementById('frame'),stage=document.getElementById('stage');
+let g='',h='';S.forEach((s,i)=>{if(s.g!==g){g=s.g;h+='<h2>'+g+'</h2>';}h+='<button type="button" data-i="'+i+'"><small>'+(i+1)+'</small><span>'+s.t+'</span></button>';});
+nav.innerHTML=h;
+let cur=0,fit=true;
+function size(){const s=S[cur];const avail=stage.clientWidth-48;const k=fit&&s.w>avail?avail/s.w:1;
+  f.width=s.w;f.height=s.h;frame.style.width=s.w+'px';frame.style.height=s.h+'px';frame.style.transform='scale('+k+')';
+  frame.style.marginBottom=(s.h*k-s.h)+'px';frame.classList.toggle('phone',s.w<500);}
+function show(i){cur=(i+S.length)%S.length;const s=S[cur];f.src='pipeline-crm-ui/'+s.id+'.html';f.title=s.t;
+  document.getElementById('open').href=f.src;document.getElementById('where').textContent='Screen '+(cur+1)+' of '+S.length+' · '+s.t;
+  nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',+b.dataset.i===cur));
+  history.replaceState(null,'','#'+s.id);size();stage.scrollTop=0;}
+nav.onclick=e=>{const b=e.target.closest('[data-i]');if(b)show(+b.dataset.i);};
+document.getElementById('prev').onclick=()=>show(cur-1);document.getElementById('next').onclick=()=>show(cur+1);
+document.getElementById('fit').onclick=e=>{fit=!fit;e.target.setAttribute('aria-pressed',fit);size();};
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1);});
+addEventListener('resize',size);
+const start=S.findIndex(s=>'#'+s.id===location.hash);show(start<0?0:start);
+</script>
+</body>
+</html>
