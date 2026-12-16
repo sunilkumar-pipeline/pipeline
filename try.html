@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline CRM – try the full process</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1d2433;background:#f3f6fa;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font-family:inherit;font-size:15px}
+a{color:#0b5cff}
+:focus-visible{outline:3px solid #ff5c35;outline-offset:2px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;background:#fff;border-bottom:1px solid #e3e8f0;padding:10px 18px;position:sticky;top:0;z-index:5}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:20px;color:#032d60;letter-spacing:-.02em}
+.logo i{display:inline-block;width:8px;border-radius:2px}
+.demo-tag{font-size:12px;font-weight:700;background:#fff4d6;color:#8a5a00;padding:4px 10px;border-radius:999px}
+.who{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.who label{font-size:13px;font-weight:700;color:#5b6577}
+.who select{height:42px;border:1px solid #c9d1dd;border-radius:10px;padding:0 10px;background:#fff;font-weight:600;min-width:250px}
+.layout{display:grid;grid-template-columns:210px minmax(0,1fr) 340px;min-height:calc(100vh - 63px)}
+.side{background:#032d60;color:#c9d6ea;padding:18px 12px;display:flex;flex-direction:column;gap:4px}
+.side .me{color:#fff;font-weight:700;font-size:14px;padding:4px 10px 14px}
+.side .me span{display:block;font-weight:500;color:#9fb3d1;font-size:12.5px;margin-top:2px}
+.nav{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;padding:11px 12px;border-radius:9px;cursor:pointer;font-weight:600;font-size:14.5px;color:#c9d6ea;min-height:44px}
+.nav:hover{background:#0e3d78;color:#fff}
+.nav[aria-current="page"]{background:#1e4a85;color:#fff}
+.nav b{background:#ff5c35;color:#fff;font-size:12px;border-radius:999px;padding:2px 8px}
+.main{padding:26px 28px 60px;min-width:0}
+h1{font-size:26px;font-weight:800;color:#032d60;margin:0;letter-spacing:-.02em}
+h2{font-size:18px;color:#032d60;margin:0}
+.sub{color:#5b6577;font-size:14.5px;margin:6px 0 0}
+.card{background:#fff;border:1px solid #e3e8f0;border-radius:14px;padding:20px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.grid{display:grid;gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:20px}
+.kpi{background:#fff;border:1px solid #e3e8f0;border-radius:14px;padding:16px}
+.kpi span{font-size:13px;color:#5b6577}
+.kpi b{display:block;font-size:26px;color:#032d60;margin-top:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;border:2px solid transparent;cursor:pointer;font-size:14.5px;text-decoration:none}
+.b-o{background:#ff5c35;color:#fff}.b-o:hover{background:#e04a24}
+.b-p{background:#0b5cff;color:#fff}.b-p:hover{background:#0847c7}
+.b-g{background:#fff;color:#032d60;border-color:#c9d1dd}.b-g:hover{border-color:#032d60}
+.b-r{background:#fff;color:#b42318;border-color:#f3b9b9}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:12px 12px;border-bottom:1px solid #eef1f6;vertical-align:middle}
+th{font-size:12.5px;color:#5b6577;font-weight:700}
+tr.click{cursor:pointer}tr.click:hover td{background:#f6f9ff}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.st-new{background:#eef1f6;color:#444e63}.st-contacted{background:#e3edff;color:#0847c7}.st-qualified{background:#e3f6ec;color:#0c6b3c}
+.st-sql{background:#efe8fd;color:#5b34b8}.st-sent_back{background:#fdecec;color:#b42318}.st-accepted{background:#ffe9e2;color:#b83a17}.st-nurture{background:#fff4d6;color:#8a5a00}.st-lost{background:#eef1f6;color:#6b7588}
+.d-opportunity{background:#e3edff;color:#0847c7}.d-proposal{background:#efe8fd;color:#5b34b8}.d-negotiation{background:#ffe9e2;color:#b83a17}.d-won{background:#e3f6ec;color:#0c6b3c}.d-lost{background:#eef1f6;color:#6b7588}
+label.f{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:#032d60}
+label.f input,label.f select,label.f textarea{height:44px;border:1px solid #c9d1dd;border-radius:10px;padding:0 11px;font-weight:500;background:#fff;color:#1d2433}
+label.f textarea{height:auto;padding:10px 11px;resize:vertical}
+.form2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.alert{border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.5}
+.a-red{background:#fdecec;border:1px solid #f3b9b9;color:#8a1c1c}
+.a-blue{background:#eef6ff;border:1px solid #cfe0ff;color:#0b2e6b}
+.a-green{background:#e3f6ec;border:1px solid #b6e2c8;color:#0c4f2e}
+.a-amber{background:#fff7e0;border:1px solid #f3d98b;color:#6b4700}
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.tl li{display:grid;grid-template-columns:14px 1fr;gap:12px;padding:0 0 14px;position:relative;font-size:14px}
+.tl li:before{content:"";width:10px;height:10px;border-radius:5px;background:#0b5cff;margin-top:5px}
+.tl li small{display:block;color:#6b7588;font-size:12.5px;margin-top:2px}
+.bant{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.bant label{display:flex;align-items:center;gap:8px;border:1px solid #c9d1dd;border-radius:10px;padding:0 12px;min-height:44px;font-weight:600;font-size:14px;cursor:pointer}
+.bant input{width:18px;height:18px;accent-color:#0b5cff}
+.stages{display:flex;gap:4px;flex-wrap:wrap}
+.stages button{flex:1;min-width:110px;min-height:44px;border:0;font-weight:700;font-size:13.5px;cursor:pointer;background:#eef1f6;color:#5b6577}
+.stages button.done{background:#ff5c35;color:#fff}
+.stages button.cur{background:#032d60;color:#fff}
+.stages button:first-child{border-radius:10px 0 0 10px}.stages button:last-child{border-radius:0 10px 10px 0}
+.guide{background:#fff;border-left:1px solid #e3e8f0;padding:22px 20px;position:sticky;top:63px;height:calc(100vh - 63px);overflow:auto}
+.bar{height:10px;background:#eef1f6;border-radius:5px;margin:12px 0 6px;overflow:hidden}
+.bar div{height:10px;background:linear-gradient(90deg,#0b5cff,#7a4fe0,#ff5c35);border-radius:5px;transition:width .3s}
+.steps{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.steps li{border:1px solid #e3e8f0;border-radius:12px;padding:12px 12px 12px 44px;position:relative;font-size:14px;line-height:1.45}
+.steps li .n{position:absolute;left:12px;top:12px;width:22px;height:22px;border-radius:11px;background:#eef1f6;color:#5b6577;font-size:12px;font-weight:800;display:grid;place-items:center}
+.steps li.ok{background:#f3fbf6;border-color:#b6e2c8}
+.steps li.ok .n{background:#089949;color:#fff}
+.steps li.next{border:2px solid #0b5cff;background:#f6f9ff}
+.steps li.next .n{background:#0b5cff;color:#fff}
+.steps li .who-t{font-size:11.5px;font-weight:800;letter-spacing:.04em;color:#5b6577;text-transform:uppercase}
+.steps li button{margin-top:8px;min-height:36px;padding:0 14px;font-size:13px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#032d60;color:#fff;padding:13px 20px;border-radius:12px;font-weight:600;font-size:14.5px;box-shadow:0 14px 40px rgba(3,45,96,.3);z-index:20;max-width:90vw}
+.modal-bg{position:fixed;inset:0;background:rgba(3,20,50,.45);display:grid;place-items:center;z-index:15;padding:16px}
+.modal{background:#fff;border-radius:16px;padding:24px;width:min(640px,100%);max-height:90vh;overflow:auto}
+.empty{color:#6b7588;text-align:center;padding:30px 10px}
+.bars{display:flex;flex-direction:column;gap:10px}
+.bars div{display:grid;grid-template-columns:150px 1fr 60px;gap:10px;align-items:center;font-size:13.5px}
+.bars span.t{height:16px;background:#eef1f6;border-radius:8px;overflow:hidden}
+.bars span.t i{display:block;height:16px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:1100px){.layout{grid-template-columns:200px minmax(0,1fr)}.guide{grid-column:1/-1;position:static;height:auto;border-left:0;border-top:1px solid #e3e8f0}}
+@media (max-width:700px){.layout{grid-template-columns:1fr}.side{flex-direction:row;flex-wrap:wrap;padding:10px}.side .me{width:100%;padding-bottom:6px}.main{padding:18px 14px 40px}.who select{min-width:0;width:100%}.who{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="logo"><span aria-hidden="true" style="display:inline-flex;gap:3px;align-items:flex-end"><i style="height:16px;background:#0b5cff"></i><i style="height:22px;background:#7a4fe0"></i><i style="height:12px;background:#ff5c35"></i></span>Pipeline</div>
+ <span class="demo-tag">Practice version · sample data</span>
+ <div class="who"><label for="who">You are signed in as</label><select id="who"></select><button class="btn b-g" id="reset" type="button">Start over</button></div>
+</header>
+<div class="layout">
+ <nav class="side" aria-label="App" id="side"></nav>
+ <main class="main" id="main" tabindex="-1"></main>
+ <aside class="guide" aria-label="Guided walkthrough" id="guide"></aside>
+</div>
+<div id="modal"></div>
+<div aria-live="polite" class="sr" id="live"></div>
+<div id="toast"></div>
+<script>
+const USERS={
+ riya:{name:'Riya Sharma',role:'Inside Sales rep',team:'is'},
+ aman:{name:'Aman Verma',role:'Inside Sales rep',team:'is'},
+ karan:{name:'Karan Mehta',role:'Account Executive (Sales)',team:'s'},
+ neha:{name:'Neha Rao',role:'Head of Sales',team:'head'}};
+const DISP={
+ 'Connected':['Interested, wants a meeting','Call back later','Not interested','Wrong person, gave referral'],
+ 'Not connected':['No answer','Busy','Switched off','Wrong number'],
+ 'Not now':['Budget next quarter','Using another tool, renews later']};
+const BACK=['Wrong contact','No budget','Company too small','Existing customer','Not a fit for our product','Duplicate of an open deal','Timeline too far out','Meeting not confirmed'];
+const STAGES=['opportunity','proposal','negotiation','won'];
+const SNAME={new:'New',contacted:'Contacted',qualified:'Qualified',sql:'With Sales',sent_back:'Sent back',accepted:'Accepted by Sales',nurture:'Nurture',lost:'Not interested'};
+const STEPS=[
+ {k:'dup',who:'riya',t:'Try to add <b>Northwind Logistics</b> as a new lead. Pipeline warns it already belongs to Aman.',go:{u:'riya',v:'leads',m:'new'}},
+ {k:'add',who:'riya',t:'Add a new lead for a company nobody owns yet, for example <b>Kaveri Textiles</b>.',go:{u:'riya',v:'leads',m:'new'}},
+ {k:'noans',who:'riya',t:'Open your new lead and log a call: <b>Not connected → No answer</b>. See the follow-up set itself.',go:{u:'riya',v:'newlead'}},
+ {k:'conn',who:'riya',t:'Log another call: <b>Connected → Interested, wants a meeting</b>.',go:{u:'riya',v:'newlead'}},
+ {k:'bant',who:'riya',t:'Tick all four qualification boxes: budget, authority, need and timeline.',go:{u:'riya',v:'newlead'}},
+ {k:'hand',who:'riya',t:'<b>Hand off</b> the lead to Karan with a meeting time and a note.',go:{u:'riya',v:'newlead'}},
+ {k:'priv',who:'aman',t:'Switch to <b>Aman</b> and open his leads. He can’t see any of Riya’s.',go:{u:'aman',v:'leads'}},
+ {k:'back',who:'karan',t:'Switch to <b>Karan</b>. In the SQL inbox, <b>send Metro Builders back</b> with a reason.',go:{u:'karan',v:'inbox'}},
+ {k:'acc',who:'karan',t:'<b>Accept</b> the lead Riya just handed you. Pipeline creates the account, contact and deal.',go:{u:'karan',v:'inbox'}},
+ {k:'won',who:'karan',t:'Open the new deal, set an amount and move it through the stages to <b>Won</b>.',go:{u:'karan',v:'deals'}},
+ {k:'seeback',who:'riya',t:'Back as <b>Riya</b>, open Metro Builders and read why Sales sent it back.',go:{u:'riya',v:'leads'}},
+ {k:'rep',who:'neha',t:'Switch to <b>Neha</b> (Head of Sales) and open <b>Reports</b> to see everything you just did.',go:{u:'neha',v:'reports'}}];
+const H=3600000;
+function seed(){const n=Date.now();
+ const L=(id,name,company,domain,owner,stage,x={})=>Object.assign({id,name,company,domain,email:name.split(' ')[0].toLowerCase()+'@'+domain,phone:'+91 98'+String(Math.floor(10000000+Math.random()*89999999)),source:'Website form',owner,stage,bant:{b:false,a:false,n:false,t:false},touches:0,follow:null,acts:[{t:n-72*H,who:USERS[owner].name,text:'Lead created · source: Website form'}]},x);
+ return {user:'riya',view:'home',sel:null,done:{},newLeadId:null,
+  leads:[
+   L('l1','Vikram Rao','Delta Motors','deltamotors.in','riya','contacted',{touches:2,follow:n+3*H}),
+   L('l2','Priya Nair','Zenith Pharma','zenithpharma.in','riya','new',{follow:n-1*H}),
+   L('l3','Suresh Gupta','Metro Builders','metrobuilders.in','riya','sql',{touches:5,bant:{b:true,a:true,n:true,t:true},handoffTo:'karan',handoffAt:n-4*H,meeting:'Mon 11:00',note:'MD, wants it for 3 sites.'}),
+   L('l4','Arjun Kapoor','Northwind Logistics','northwind.in','aman','contacted',{touches:3,follow:n+20*H}),
+   L('l5','Fatima Sheikh','Orbit Retail','orbitretail.in','aman','new')],
+  accounts:[{id:'a1',name:'Sunrise Hospitals',domain:'sunrise.in',owner:'karan',contacts:[{name:'Dr Mehta',role:'Decision maker'},{name:'S. Iyer',role:'Finance'}]}],
+  deals:[{id:'d1',name:'Sunrise Hospitals – 40 users',acct:'a1',owner:'karan',stage:'proposal',amount:4200000,close:'28 Feb',lead:null}],
+  backs:[]};}
+let S;try{S=JSON.parse(localStorage.getItem('pipeline-try')||'null')}catch(e){S=null}
+if(!S||!S.leads)S=seed();
+function save(){try{localStorage.setItem('pipeline-try',JSON.stringify(S))}catch(e){}}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rupee=v=>{if(!v)return '₹0';if(v>=1e7)return '₹'+(v/1e7).toFixed(2).replace(/\.?0+$/,'')+' Cr';if(v>=1e5)return '₹'+(v/1e5).toFixed(1).replace(/\.0$/,'')+' L';return '₹'+v.toLocaleString('en-IN')};
+const when=t=>{const d=t-Date.now(),h=Math.round(Math.abs(d)/H);if(Math.abs(d)<H)return d<0?'just now':'within the hour';return d<0?(h<24?h+' h ago':Math.round(h/24)+' days ago'):(h<24?'in '+h+' h':'in '+Math.round(h/24)+' days')};
+const me=()=>USERS[S.user];
+function tick(k){if(!S.done[k]){S.done[k]=true;const i=STEPS.findIndex(s=>s.k===k);toast('Step '+(i+1)+' done ✓');const g=$('#guide');if(g)g.innerHTML=guide();save();}}
+function toast(m){$('#toast').innerHTML='<div class="toast" role="status">'+esc(m)+'</div>';$('#live').textContent=m;clearTimeout(toast.t);toast.t=setTimeout(()=>$('#toast').innerHTML='',3200)}
+function log(l,text){l.acts.unshift({t:Date.now(),who:me().name,text})}
+function visibleLeads(){const u=S.user;if(u==='neha')return S.leads;if(USERS[u].team==='is')return S.leads.filter(l=>l.owner===u);return S.leads.filter(l=>l.handoffTo===u)}
+function go(view,sel){S.view=view;S.sel=sel??null;render();$('#main').focus()}
+function setUser(u){S.user=u;S.view='home';S.sel=null;render()}
+
+function sideNav(){const u=S.user,t=me().team;let items=[['home','My day']];
+ if(t==='is')items.push(['leads','My leads']);
+ if(t==='s'){const n=S.leads.filter(l=>l.stage==='sql'&&l.handoffTo===u).length;items.push(['inbox','SQL inbox',n]);items.push(['deals','Deals']);items.push(['accounts','Accounts'])}
+ if(t==='head'){items.push(['reports','Reports']);items.push(['leads','All leads']);items.push(['deals','All deals'])}
+ const cur=S.view==='lead'?'leads':S.view==='deal'?'deals':S.view;
+ return '<div class="me">'+esc(me().name)+'<span>'+esc(me().role)+'</span></div>'+items.map(([v,l,n])=>'<button class="nav" data-go="'+v+'"'+(cur===v?' aria-current="page"':'')+'>'+l+(n?'<b>'+n+'</b>':'')+'</button>').join('');}
+
+function vHome(){const u=S.user,t=me().team;let h='<h1>Good afternoon, '+esc(me().name.split(' ')[0])+'</h1>';
+ if(t==='is'){const L=visibleLeads();const due=L.filter(l=>l.follow&&l.follow<Date.now()+24*H&&!['sql','accepted','lost'].includes(l.stage));const back=L.filter(l=>l.stage==='sent_back');
+  h+='<p class="sub">Your leads only. Other reps’ leads are private to them.</p><div class="kpis"><div class="kpi"><span>My open leads</span><b>'+L.filter(l=>!['accepted','lost'].includes(l.stage)).length+'</b></div><div class="kpi"><span>Follow-ups in 24 h</span><b>'+due.length+'</b></div><div class="kpi"><span>With Sales</span><b>'+L.filter(l=>l.stage==='sql').length+'</b></div><div class="kpi"><span>Accepted by Sales</span><b>'+L.filter(l=>l.stage==='accepted').length+'</b></div></div>';
+  if(back.length)h+='<div class="alert a-red" style="margin-top:20px"><b>'+back.length+' lead'+(back.length>1?'s':'')+' sent back by Sales.</b> Open '+back.map(l=>'<a href="#" data-lead="'+l.id+'">'+esc(l.company)+'</a>').join(', ')+' to see why.</div>';
+  h+='<div class="card" style="margin-top:20px"><div class="row" style="justify-content:space-between"><h2>Call next</h2><button class="btn b-o" data-new>+ New lead</button></div>'+leadTable(L.filter(l=>!['sql','accepted','lost'].includes(l.stage)).sort((a,b)=>(a.follow||9e15)-(b.follow||9e15)),true)+'</div>';}
+ else if(t==='s'){const ib=S.leads.filter(l=>l.stage==='sql'&&l.handoffTo===u);const D=S.deals.filter(d=>d.owner===u);
+  h+='<p class="sub">Leads handed to you, your accounts and your deals.</p><div class="kpis"><div class="kpi"><span>SQLs waiting</span><b>'+ib.length+'</b></div><div class="kpi"><span>Open pipeline</span><b>'+rupee(D.filter(d=>!['won','lost'].includes(d.stage)).reduce((a,d)=>a+(+d.amount||0),0))+'</b></div><div class="kpi"><span>Won</span><b>'+rupee(D.filter(d=>d.stage==='won').reduce((a,d)=>a+(+d.amount||0),0))+'</b></div><div class="kpi"><span>Accounts</span><b>'+S.accounts.filter(a=>a.owner===u).length+'</b></div></div>';
+  h+=ib.length?'<div class="alert a-amber" style="margin-top:20px"><b>'+ib.length+' SQL'+(ib.length>1?'s':'')+' waiting for you.</b> Accept or send back within 24 hours. <a href="#" data-go="inbox">Open the inbox</a></div>':'<div class="alert a-green" style="margin-top:20px">Your SQL inbox is clear.</div>';}
+ else{h+='<p class="sub">You see every team’s leads, deals and reports.</p>'+kpiHead()+'<div style="margin-top:20px"><button class="btn b-p" data-go="reports">Open reports</button></div>';}
+ return h;}
+
+function leadTable(L,mine){if(!L.length)return '<p class="empty">No leads here yet.</p>';
+ return '<div style="overflow:auto"><table><thead><tr><th scope="col">Company</th><th scope="col">Contact</th><th scope="col">Stage</th>'+(mine?'<th scope="col">Next follow-up</th>':'<th scope="col">Owner</th>')+'</tr></thead><tbody>'+
+ L.map(l=>'<tr class="click" data-lead="'+l.id+'"><td><a href="#" data-lead="'+l.id+'"><b>'+esc(l.company)+'</b></a></td><td>'+esc(l.name)+'</td><td><span class="chip st-'+l.stage+'">'+SNAME[l.stage]+'</span></td><td>'+(mine?(l.follow?'<span style="color:'+(l.follow<Date.now()?'#b42318':'#1d2433')+'">'+(l.follow<Date.now()?'Overdue · ':'')+when(l.follow)+'</span>':'—'):esc(USERS[l.owner].name))+'</td></tr>').join('')+'</tbody></table></div>';}
+
+function vLeads(){const L=visibleLeads();const mine=me().team==='is';
+ if(S.user==='aman')tick('priv');
+ return '<div class="row" style="justify-content:space-between"><div><h1>'+(mine?'My leads':'All leads')+'</h1><p class="sub">'+(mine?'Only leads you own. You can’t see other reps’ leads.':'Every lead in every team.')+'</p></div>'+(mine?'<button class="btn b-o" data-new>+ New lead</button>':'')+'</div><div class="card" style="margin-top:18px">'+leadTable(L,mine)+'</div>';}
+
+function vLead(){const l=S.leads.find(x=>x.id===S.sel);if(!l||!visibleLeads().includes(l))return '<p class="empty">You don’t have access to this lead.</p>';
+ const own=l.owner===S.user,ae=S.user===l.handoffTo&&l.stage==='sql';const open=own&&!['sql','accepted','lost'].includes(l.stage);
+ if(own&&l.stage==='sent_back')tick('seeback');
+ let h='<button class="btn b-g" data-go="'+(me().team==='s'?'inbox':'leads')+'" style="min-height:38px">‹ Back</button><div class="row" style="justify-content:space-between;margin-top:16px"><div><h1>'+esc(l.company)+'</h1><p class="sub">'+esc(l.name)+' · '+esc(l.email)+' · '+esc(l.phone)+' · owner '+esc(USERS[l.owner].name)+'</p></div><span class="chip st-'+l.stage+'" style="font-size:13px">'+SNAME[l.stage]+'</span></div>';
+ if(l.stage==='sent_back')h+='<div class="alert a-red" style="margin-top:16px"><b>Sent back by '+esc(USERS[l.backBy]?.name||'Sales')+':</b> '+esc(l.backReason)+(l.backNote?' — “'+esc(l.backNote)+'”':'')+'<br>Fix it and hand it off again, or close it.</div>';
+ if(l.stage==='sql')h+='<div class="alert a-amber" style="margin-top:16px"><b>With '+esc(USERS[l.handoffTo].name)+'</b> · meeting '+esc(l.meeting)+' · '+hoursLeft(l)+' h left to accept.'+(l.note?' Note: “'+esc(l.note)+'”':'')+'</div>';
+ if(l.stage==='accepted')h+='<div class="alert a-green" style="margin-top:16px"><b>Accepted by Sales.</b> It’s now an account and a deal owned by '+esc(USERS[l.handoffTo].name)+'.</div>';
+ h+='<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(330px,1fr));margin-top:18px;align-items:start"><div class="grid">';
+ if(open){h+='<form class="card" id="callf"><h2>Log a call</h2><div class="form2" style="margin-top:14px"><label class="f">Disposition<select name="d" id="disp">'+Object.keys(DISP).map(k=>'<option>'+k+'</option>').join('')+'</select></label><label class="f">Sub-disposition<select name="s" id="subd">'+DISP.Connected.map(k=>'<option>'+k+'</option>').join('')+'</select></label></div><label class="f" style="margin-top:14px">Note <textarea name="n" rows="2" placeholder="What did they say?"></textarea></label><button class="btn b-p" style="margin-top:14px">Save call</button></form>';
+  const b=l.bant;h+='<div class="card"><h2>Qualification</h2><p class="sub">Tick each one you’ve confirmed on a call.</p><div class="bant" style="margin-top:12px">'+[['b','Budget'],['a','Authority'],['n','Need'],['t','Timeline']].map(([k,n])=>'<label><input type="checkbox" data-bant="'+k+'"'+(b[k]?' checked':'')+'>'+n+'</label>').join('')+'</div></div>';
+  const q=b.b&&b.a&&b.n&&b.t;h+='<form class="card" id="handf"><h2>Hand off to Sales</h2>'+(q?'':'<p class="sub">Confirm all four qualification boxes first.</p>')+'<div class="form2" style="margin-top:14px"><label class="f">Sales rep<select name="ae"><option value="karan">Karan Mehta</option></select></label><label class="f">Meeting<select name="m"><option>Tomorrow 11:00</option><option>Tomorrow 15:00</option><option>Mon 11:00</option></select></label></div><label class="f" style="margin-top:14px">Note for Sales<textarea name="n" rows="2" placeholder="Who they are, what they need"></textarea></label><button class="btn b-o" style="margin-top:14px"'+(q?'':' disabled')+'>Hand off to Sales</button></form>';}
+ if(ae)h+='<div class="card"><h2>Your decision</h2><p class="sub">'+hoursLeft(l)+' hours left to answer.</p><div class="row" style="margin-top:12px"><button class="btn b-o" data-accept="'+l.id+'">Accept</button><button class="btn b-r" data-back="'+l.id+'">Send back with reason</button></div></div>';
+ h+='<div class="card"><h2>Details</h2><table style="margin-top:8px"><tbody><tr><th scope="row">Source</th><td>'+esc(l.source)+'</td></tr><tr><th scope="row">Calls made</th><td>'+l.touches+'</td></tr><tr><th scope="row">Next follow-up</th><td>'+(l.follow&&!['sql','accepted'].includes(l.stage)?when(l.follow):'—')+'</td></tr><tr><th scope="row">BANT</th><td>'+['b','a','n','t'].filter(k=>l.bant[k]).length+' of 4</td></tr></tbody></table></div></div>';
+ h+='<div class="card"><h2>Timeline</h2><ul class="tl" style="margin-top:14px">'+l.acts.map(a=>'<li><div>'+esc(a.text)+'<small>'+esc(a.who)+' · '+when(a.t)+'</small></div></li>').join('')+'</ul></div></div>';
+ return h;}
+const hoursLeft=l=>Math.max(0,Math.round(24-(Date.now()-l.handoffAt)/H));
+
+function vInbox(){const L=S.leads.filter(l=>l.stage==='sql'&&l.handoffTo===S.user);
+ return '<h1>SQL inbox</h1><p class="sub">Qualified leads handed to you. Accept, or send back with a reason, within 24 hours.</p><div class="grid" style="margin-top:18px">'+(L.length?L.map(l=>'<div class="card" style="border:2px solid #7a4fe0"><div class="row" style="justify-content:space-between"><div><h2>'+esc(l.company)+'</h2><p class="sub">From '+esc(USERS[l.owner].name)+' · '+esc(l.name)+' · meeting '+esc(l.meeting)+'</p></div><span class="chip '+(hoursLeft(l)<8?'st-sent_back':'st-accepted')+'">'+hoursLeft(l)+' h left</span></div>'+(l.note?'<p style="margin:12px 0 0;font-size:14.5px">“'+esc(l.note)+'”</p>':'')+'<div class="row" style="margin-top:14px"><button class="btn b-o" data-accept="'+l.id+'">Accept</button><button class="btn b-r" data-back="'+l.id+'">Send back with reason</button><button class="btn b-g" data-lead="'+l.id+'">See calls and notes</button></div></div>').join(''):'<div class="card empty">Nothing waiting. Inside Sales hasn’t handed you anything new.</div>')+'</div>';}
+
+function dealsFor(){return S.user==='neha'?S.deals:S.deals.filter(d=>d.owner===S.user)}
+function vDeals(){const D=dealsFor();return '<h1>'+(S.user==='neha'?'All deals':'My deals')+'</h1><p class="sub">Open a deal to change its stage, amount or contacts.</p><div class="card" style="margin-top:18px">'+(D.length?'<div style="overflow:auto"><table><thead><tr><th scope="col">Deal</th><th scope="col">Stage</th><th scope="col">Amount</th><th scope="col">Close</th><th scope="col">From lead</th></tr></thead><tbody>'+D.map(d=>'<tr class="click" data-deal="'+d.id+'"><td><a href="#" data-deal="'+d.id+'"><b>'+esc(d.name)+'</b></a></td><td><span class="chip d-'+d.stage+'">'+cap(d.stage)+'</span></td><td>'+rupee(+d.amount)+'</td><td>'+esc(d.close)+'</td><td>'+(d.lead?esc(USERS[S.leads.find(l=>l.id===d.lead).owner].name):'—')+'</td></tr>').join('')+'</tbody></table></div>':'<p class="empty">No deals yet. Accept an SQL to create one.</p>')+'</div>';}
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+
+function vDeal(){const d=S.deals.find(x=>x.id===S.sel);if(!d)return '';const a=S.accounts.find(x=>x.id===d.acct);const l=d.lead&&S.leads.find(x=>x.id===d.lead);const edit=d.owner===S.user;const i=STAGES.indexOf(d.stage);
+ return '<button class="btn b-g" data-go="deals" style="min-height:38px">‹ Deals</button><div class="row" style="justify-content:space-between;margin-top:16px"><div><h1>'+esc(d.name)+'</h1><p class="sub">Account: '+esc(a.name)+' · owner '+esc(USERS[d.owner].name)+'</p></div><span class="chip d-'+d.stage+'" style="font-size:13px">'+cap(d.stage)+'</span></div>'+
+ '<div class="card" style="margin-top:18px"><h2>Stage</h2><p class="sub">'+(edit?'Click the next stage to move the deal.':'Only the owner can move this deal.')+'</p><div class="stages" style="margin-top:12px">'+STAGES.map((s,j)=>'<button type="button" data-stage="'+s+'" class="'+(j<i?'done':j===i?'cur':'')+'"'+(edit?'':' disabled')+(j===i?' aria-current="step"':'')+'>'+cap(s)+'</button>').join('')+'</div>'+(d.stage==='won'?'<div class="alert a-green" style="margin-top:14px"><b>Won.</b> The renewal reminder will open 90 days before it’s due.</div>':'')+'</div>'+
+ '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:16px;align-items:start"><form class="card" id="dealf"><h2>Amount and close date</h2><div class="form2" style="margin-top:12px"><label class="f">Amount (₹)<input name="amt" inputmode="numeric" value="'+(d.amount||'')+'" placeholder="e.g. 1800000"'+(edit?'':' disabled')+'></label><label class="f">Close date<input name="close" value="'+esc(d.close)+'"'+(edit?'':' disabled')+'></label></div>'+(edit?'<button class="btn b-p" style="margin-top:14px">Save</button>':'')+'<p class="sub" style="margin-top:10px">Shown as '+rupee(+d.amount)+'</p></form>'+
+ '<div class="card"><h2>Buying team</h2><ul class="tl" style="margin-top:12px">'+a.contacts.map(c=>'<li><div><b>'+esc(c.name)+'</b><small>'+esc(c.role)+'</small></div></li>').join('')+'</ul>'+(l?'<p class="sub" style="margin-top:6px">Came from '+esc(USERS[l.owner].name)+'’s lead, with '+l.touches+' calls in its history.</p>':'')+'</div></div>';}
+
+function vAccounts(){const A=S.accounts.filter(a=>a.owner===S.user);return '<h1>Accounts</h1><p class="sub">One account per company. Accepting an SQL creates one.</p><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:18px">'+A.map(a=>{const D=S.deals.filter(d=>d.acct===a.id);return '<div class="card"><h2>'+esc(a.name)+'</h2><p class="sub">'+esc(a.domain)+' · '+a.contacts.length+' contact'+(a.contacts.length>1?'s':'')+'</p>'+D.map(d=>'<p style="margin:10px 0 0"><a href="#" data-deal="'+d.id+'">'+esc(d.name)+'</a> <span class="chip d-'+d.stage+'">'+cap(d.stage)+'</span></p>').join('')+'</div>'}).join('')+'</div>';}
+
+function kpiHead(){const L=S.leads,D=S.deals;return '<div class="kpis"><div class="kpi"><span>Leads</span><b>'+L.length+'</b></div><div class="kpi"><span>Handed to Sales</span><b>'+L.filter(l=>l.handoffAt).length+'</b></div><div class="kpi"><span>Accepted</span><b>'+L.filter(l=>l.stage==='accepted').length+'</b></div><div class="kpi"><span>Sent back</span><b>'+S.backs.length+'</b></div><div class="kpi"><span>Open pipeline</span><b>'+rupee(D.filter(d=>!['won','lost'].includes(d.stage)).reduce((a,d)=>a+(+d.amount||0),0))+'</b></div><div class="kpi"><span>Won</span><b>'+rupee(D.filter(d=>d.stage==='won').reduce((a,d)=>a+(+d.amount||0),0))+'</b></div></div>';}
+function bars(rows,color){const m=Math.max(1,...rows.map(r=>r[1]));return '<div class="bars">'+rows.map(([n,v,lab])=>'<div><span>'+esc(n)+'</span><span class="t"><i style="width:'+(v/m*100)+'%;background:'+color+'"></i></span><b>'+(lab??v)+'</b></div>').join('')+'</div>';}
+function vReports(){tick('rep');const L=S.leads,D=S.deals;
+ const funnel=[['All leads',L.length],['Contacted',L.filter(l=>l.touches>0).length],['Handed off',L.filter(l=>l.handoffAt).length],['Accepted',L.filter(l=>l.stage==='accepted').length],['Won',D.filter(d=>d.stage==='won'&&d.lead).length]];
+ const reasons={};S.backs.forEach(b=>reasons[b]=(reasons[b]||0)+1);
+ const byRep=['riya','aman'].map(u=>[USERS[u].name,L.filter(l=>l.owner===u).reduce((a,l)=>a+l.touches,0)]);
+ return '<h1>Reports</h1><p class="sub">Every number here updates as the teams work.</p>'+kpiHead()+'<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(340px,1fr));margin-top:18px"><div class="card"><h2>Funnel, lead to won</h2><div style="margin-top:14px">'+bars(funnel,'#0b5cff')+'</div></div><div class="card"><h2>Pipeline by stage</h2><div style="margin-top:14px">'+bars(STAGES.map(s=>[cap(s),D.filter(d=>d.stage===s).reduce((a,d)=>a+(+d.amount||0),0),rupee(D.filter(d=>d.stage===s).reduce((a,d)=>a+(+d.amount||0),0))]),'#ff5c35')+'</div></div><div class="card"><h2>Why Sales sent leads back</h2><div style="margin-top:14px">'+(S.backs.length?bars(Object.entries(reasons),'#b42318'):'<p class="empty">No leads sent back yet.</p>')+'</div></div><div class="card"><h2>Calls by Inside Sales rep</h2><div style="margin-top:14px">'+bars(byRep,'#7a4fe0')+'</div></div></div>';}
+
+function guide(){const n=STEPS.filter(s=>S.done[s.k]).length;const nx=STEPS.find(s=>!S.done[s.k]);
+ return '<h2 style="font-size:19px">Walk through the whole process</h2><p class="sub">12 steps, about 10 minutes. You’ll play four people. Steps tick off as you do them.</p><div class="bar" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="12" aria-valuenow="'+n+'"><div style="width:'+(n/12*100)+'%"></div></div><b style="font-size:14px">'+n+' of 12 done</b>'+(n===12?'<div class="alert a-green" style="margin-top:14px"><b>You’ve run the full process.</b> A lead went from Inside Sales to a won deal, with the send-back loop and reports. Press “Start over” to try again.</div>':'')+
+ '<ol class="steps">'+STEPS.map((s,i)=>'<li class="'+(S.done[s.k]?'ok':s===nx?'next':'')+'"><span class="n" aria-hidden="true">'+(S.done[s.k]?'✓':i+1)+'</span><div class="who-t">'+USERS[s.who].name+(S.done[s.k]?' · done':'')+'</div>'+s.t+(s===nx?'<br><button class="btn b-p" data-step="'+i+'">Take me there</button>':'')+'</li>').join('')+'</ol>';}
+
+function render(){const sel=$('#who');sel.innerHTML=Object.entries(USERS).map(([k,u])=>'<option value="'+k+'"'+(k===S.user?' selected':'')+'>'+u.name+' – '+u.role+'</option>').join('');
+ $('#side').innerHTML=sideNav();
+ const v={home:vHome,leads:vLeads,lead:vLead,inbox:vInbox,deals:vDeals,deal:vDeal,accounts:vAccounts,reports:vReports}[S.view]||vHome;
+ $('#main').innerHTML=v();$('#guide').innerHTML=guide();save();}
+
+function modal(html){$('#modal').innerHTML='<div class="modal-bg"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">'+html+'</div></div>';const f=$('#modal input,#modal select');f&&f.focus();}
+function closeModal(){$('#modal').innerHTML=''}
+function newLead(){modal('<h2 id="mt" style="font-size:22px">New lead</h2><p class="sub">Pipeline checks for duplicates as you type.</p><form id="newf" class="form2" style="margin-top:16px"><label class="f">Contact name<input name="name" required autocomplete="off"></label><label class="f">Company<input name="company" required id="nc" autocomplete="off"></label><label class="f">Work email<input name="email" type="email" required id="ne" autocomplete="off"></label><label class="f">Mobile<input name="phone" placeholder="+91"></label><label class="f">Source<select name="source"><option>Website form</option><option>Event</option><option>Referral</option><option>Bought list</option><option>LinkedIn</option></select></label><label class="f">Campaign<input name="camp" placeholder="Optional"></label><div id="dup" style="grid-column:1/-1" aria-live="polite"></div><div class="row" style="grid-column:1/-1;justify-content:flex-end"><button type="button" class="btn b-g" data-close>Cancel</button><button class="btn b-o" id="saveLead">Save lead</button></div></form>');}
+function dupOf(company,email){const c=(company||'').trim().toLowerCase(),d=(email||'').split('@')[1]?.toLowerCase();return S.leads.find(l=>(c.length>2&&l.company.toLowerCase()===c)||(d&&l.domain===d));}
+function checkDup(){const d=dupOf($('#nc').value,$('#ne').value);$('#dup').innerHTML=d?'<div class="alert a-red"><b>Possible duplicate.</b> '+esc(d.company)+' is already owned by '+esc(USERS[d.owner].name)+(d.owner===S.user?' (you)':'')+'. You can’t save it again. Ask your manager to transfer it if you should own it.</div>':'';$('#saveLead').disabled=!!d;if(d&&d.owner!==S.user&&S.user==='riya')tick('dup');}
+
+document.addEventListener('click',e=>{const t=e.target.closest('[data-go],[data-lead],[data-deal],[data-new],[data-close],[data-accept],[data-back],[data-stage],[data-step],#reset');if(!t)return;
+ if(t.tagName==='A')e.preventDefault();
+ if(t.id==='reset'){if(confirm('Start over with fresh sample data?')){S=seed();closeModal();render();toast('Fresh start. Begin with step 1.')}return}
+ if(t.dataset.go)return go(t.dataset.go);
+ if(t.dataset.lead)return go('lead',t.dataset.lead);
+ if(t.dataset.deal)return go('deal',t.dataset.deal);
+ if('new' in t.dataset)return newLead();
+ if('close' in t.dataset)return closeModal();
+ if(t.dataset.step){const s=STEPS[+t.dataset.step].go;S.user=s.u;if(s.v==='newlead'){const l=S.leads.find(x=>x.id===S.newLeadId);if(l)return go('lead',l.id);return go('leads')}go(s.v);if(s.m==='new')newLead();return}
+ if(t.dataset.accept){const l=S.leads.find(x=>x.id===t.dataset.accept);const a={id:'a'+Date.now(),name:l.company,domain:l.domain,owner:S.user,contacts:[{name:l.name,role:'Champion'}]};S.accounts.push(a);const d={id:'d'+Date.now(),name:l.company+' – new deal',acct:a.id,owner:S.user,stage:'opportunity',amount:0,close:'31 Mar',lead:l.id};S.deals.push(d);l.stage='accepted';log(l,'Accepted by '+me().name+'. Account, contact and deal created.');if(l.id===S.newLeadId)tick('acc');toast('Accepted. Account, contact and deal created.');return go('deal',d.id)}
+ if(t.dataset.back){const l=S.leads.find(x=>x.id===t.dataset.back);modal('<h2 id="mt" style="font-size:22px">Send '+esc(l.company)+' back</h2><p class="sub">The lead goes back to '+esc(USERS[l.owner].name)+' with your reason. It counts in the reports.</p><form id="backf" data-id="'+l.id+'" style="margin-top:16px;display:grid;gap:14px"><label class="f">Reason<select name="r" required><option value="">Choose a reason</option>'+BACK.map(b=>'<option>'+b+'</option>').join('')+'</select></label><label class="f">Note for Inside Sales<textarea name="n" rows="2" placeholder="What should they fix?"></textarea></label><div class="row" style="justify-content:flex-end"><button type="button" class="btn b-g" data-close>Cancel</button><button class="btn b-r">Send back</button></div></form>');return}
+ if(t.dataset.stage){const d=S.deals.find(x=>x.id===S.sel);const to=t.dataset.stage;if(STAGES.indexOf(to)>STAGES.indexOf(d.stage)+1){toast('Move one stage at a time.');return}if(to==='won'&&!(+d.amount)){toast('Add an amount before marking the deal won.');return}d.stage=to;if(to==='won'&&d.lead===S.newLeadId)tick('won');toast('Deal moved to '+cap(to)+'.');render();}
+});
+document.addEventListener('change',e=>{
+ if(e.target.id==='who')return setUser(e.target.value);
+ if(e.target.id==='disp'){$('#subd').innerHTML=DISP[e.target.value].map(k=>'<option>'+k+'</option>').join('')}
+ if(e.target.dataset.bant){const l=S.leads.find(x=>x.id===S.sel);l.bant[e.target.dataset.bant]=e.target.checked;const b=l.bant;if(b.b&&b.a&&b.n&&b.t){l.stage='qualified';log(l,'Qualified: budget, authority, need and timeline confirmed');if(l.id===S.newLeadId)tick('bant')}render()}
+});
+document.addEventListener('input',e=>{if(e.target.id==='nc'||e.target.id==='ne')checkDup()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#modal').innerHTML)closeModal()});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,F=new FormData(f);
+ if(f.id==='newf'){if(dupOf(F.get('company'),F.get('email')))return;const em=F.get('email');const l={id:'l'+Date.now(),name:F.get('name'),company:F.get('company'),domain:em.split('@')[1].toLowerCase(),email:em,phone:F.get('phone')||'—',source:F.get('source'),owner:S.user,stage:'new',bant:{b:false,a:false,n:false,t:false},touches:0,follow:Date.now()+H,acts:[]};log(l,'Lead created · source: '+l.source+(F.get('camp')?' · campaign: '+F.get('camp'):''));S.leads.push(l);if(S.user==='riya'){S.newLeadId=l.id;tick('add')}closeModal();toast('Lead saved. First call due within the hour.');return go('lead',l.id)}
+ if(f.id==='callf'){const l=S.leads.find(x=>x.id===S.sel);const d=F.get('d'),s=F.get('s');l.touches++;let msg;
+  if(d==='Connected'&&s.startsWith('Interested')){l.stage='contacted';l.follow=Date.now()+24*H;msg='Next step: qualify and hand off.';if(l.id===S.newLeadId)tick('conn')}
+  else if(d==='Connected'&&s==='Not interested'){l.stage='lost';l.follow=null;msg='Lead closed as not interested.'}
+  else if(d==='Not now'){l.stage='nurture';l.follow=Date.now()+90*24*H;msg='Moved to nurture. Pipeline reminds you in 3 months.'}
+  else{if(l.stage==='new')l.stage='contacted';l.follow=Date.now()+(d==='Not connected'?4:48)*H;msg='Follow-up set '+when(l.follow)+'.';if(s==='No answer'&&l.id===S.newLeadId)tick('noans')}
+  log(l,'Call '+l.touches+': '+d+' → '+s+(F.get('n')?' · “'+F.get('n')+'”':''));toast('Call saved. '+msg);return render()}
+ if(f.id==='handf'){const l=S.leads.find(x=>x.id===S.sel);l.stage='sql';l.handoffTo=F.get('ae');l.handoffAt=Date.now();l.meeting=F.get('m');l.note=F.get('n');l.backReason=null;log(l,'Handed off to '+USERS[l.handoffTo].name+' · meeting '+l.meeting);if(l.id===S.newLeadId)tick('hand');toast('Handed off. Karan has 24 hours to answer.');return render()}
+ if(f.id==='backf'){const l=S.leads.find(x=>x.id===f.dataset.id);l.stage='sent_back';l.backReason=F.get('r');l.backNote=F.get('n');l.backBy=S.user;S.backs.push(l.backReason);l.follow=Date.now()+2*H;log(l,'Sent back by '+me().name+': '+l.backReason+(l.backNote?' · “'+l.backNote+'”':''));if(l.company==='Metro Builders')tick('back');closeModal();toast('Sent back to '+USERS[l.owner].name+' with your reason.');return go('inbox')}
+ if(f.id==='dealf'){const d=S.deals.find(x=>x.id===S.sel);d.amount=+String(F.get('amt')).replace(/[^\d]/g,'')||0;d.close=F.get('close');toast('Deal saved: '+rupee(d.amount)+'.');return render()}
+});
+render();
+</script>
+</body>
+</html>
