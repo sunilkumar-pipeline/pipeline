@@ -1,6 +1,6 @@
 # Wireframes
 
-A gallery of wireframes, flows and prototypes: https://sunilkumar-zoping.github.io/Zopping-Sales/wireframes/
+A gallery of wireframes, flows and prototypes: https://sunilkumar-pipeline.github.io/pipeline/wireframes/
 
 ## Add a wireframe (on github.com, no tools needed)
 
